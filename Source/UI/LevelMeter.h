@@ -49,7 +49,7 @@ public:
     }
 
 private:
-    static constexpr int textUpdateTicks = 3; // число обновляется раз в 3 тика (30 Гц) = 10 раз в секунду
+    static constexpr int textUpdateTicks = 5; // число обновляется раз в 3 тика (30 Гц) = 10 раз в секунду
 
     struct Channel{
         float levelDb = floorDb;
