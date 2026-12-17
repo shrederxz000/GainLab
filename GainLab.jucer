@@ -2,10 +2,10 @@
 
 <JUCERPROJECT id="OQrqkX" name="GainLab" projectType="audioplug" jucerFormatVersion="1"
               companyName="shrederxz000" pluginFormats="buildVST3" pluginName="GainLab"
-              pluginManufacturer="shrederxz000" pluginDesc="GainLab" pluginCode="GLab"
-              pluginManufacturerCode="Shxz" cppLanguageStandard="20" version="1.0.0"
-              pluginAUMainType="'aufx'" pluginVSTCategory="kPlugCategEffect"
-              useAppConfig="0" addUsingNamespaceToJuceHeader="0" pluginAAXCategory="2"
+              pluginManufacturer="shrederxz000" pluginDesc="GainLab" pluginCode="GLAB"
+              pluginManufacturerCode="SHXZ" cppLanguageStandard="20" version="1.0.0"
+              pluginAUMainType="'aufx'" useAppConfig="0" addUsingNamespaceToJuceHeader="0"
+              pluginAAXCategory="0,2" pluginVSTCategory="kPlugCategEffect"
               pluginVST3Category="Dynamics">
   <MAINGROUP id="hl4vbE" name="GainLab">
     <GROUP id="{0484C700-BEC1-D89B-B129-DE330935FFA4}" name="DSP">
