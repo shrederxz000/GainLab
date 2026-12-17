@@ -56,10 +56,10 @@
  #define JucePlugin_ManufacturerEmail      ""
 #endif
 #ifndef  JucePlugin_ManufacturerCode
- #define JucePlugin_ManufacturerCode       0x5368787a
+ #define JucePlugin_ManufacturerCode       0x5348585a
 #endif
 #ifndef  JucePlugin_PluginCode
- #define JucePlugin_PluginCode             0x474c6162
+ #define JucePlugin_PluginCode             0x474c4142
 #endif
 #ifndef  JucePlugin_IsSynth
  #define JucePlugin_IsSynth                0
