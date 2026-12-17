@@ -79,7 +79,7 @@ void GainLabAudioProcessorEditor::paint (juce::Graphics& g){
     drawColumnText(g, "dB", outputX, 570.0f);
 
     // шкала уровней между индикаторами
-    for (int db : { -24, -18, -12, -9, -6, -3, -1, 0, 3, 12 }){
+    for (int db : { -24, -18, -12, -9, -6, -3, 0, 3, 12 }){
         const float y = Theme::colTopY + LevelMeter::dbToY((float) db);
         Theme::drawCentered(g, Theme::signedText((float) db, LevelMeter::floorDb),
                             { inputX + Theme::colWidth, y - 7.0f, Theme::colWidth, 14.0f },

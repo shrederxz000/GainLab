@@ -1,0 +1,1653 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		E600CB6119F553D9AFF74487 /* GainLab - All */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 353C7A1B23877CAA455636E5;
+			buildPhases = (
+			);
+			dependencies = (
+				2E522B30869BBF46ECEF7DD9,
+				9B0D7CBD3954A4D709053770,
+				1B8551F38F310BDDC694051F,
+			);
+			name = "GainLab - All";
+			productName = GainLab;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		086556570AA8F899FE30E720 /* include_juce_graphics.mm */ = {isa = PBXBuildFile; fileRef = AEEA24662359F1AB9ECCA624; };
+		0DFFB6887717BDA81C54781B /* include_juce_core.mm */ = {isa = PBXBuildFile; fileRef = 497E645FC471193019AB4C0B; };
+		0E6037D3156AAFF5B37E4B87 /* DiscRecording.framework */ = {isa = PBXBuildFile; fileRef = 7DF72FEC8A1422771BFEB90E; };
+		1079B782F4B212FA10067497 /* CoreAudioKit.framework */ = {isa = PBXBuildFile; fileRef = 22B693775FF02F786B61FAAD; };
+		118042E5017B603453BF2920 /* Cocoa.framework */ = {isa = PBXBuildFile; fileRef = 131909E40C0D40B56FE886C3; };
+		13286E9DE0C1E3DA7F85A4AF /* include_juce_graphics_libwebp_dec.c */ = {isa = PBXBuildFile; fileRef = F1CC49A7514384FB7014741B; };
+		1778BD8FAE1603114E8BF155 /* DiscRecording.framework */ = {isa = PBXBuildFile; fileRef = 7DF72FEC8A1422771BFEB90E; };
+		1B502E4D8BAD05FCC8C1F4A4 /* AudioToolbox.framework */ = {isa = PBXBuildFile; fileRef = 44FDEFBE1868536A7E1520A4; };
+		2097341DDE327AB41E8B04AD /* include_juce_graphics_libpng.c */ = {isa = PBXBuildFile; fileRef = 028FB5434D65223E1EE58DD1; };
+		2167D7F01DC166F3B14BF26D /* include_juce_gui_basics_2.cpp */ = {isa = PBXBuildFile; fileRef = 07090C48D18C43ABD9427504; };
+		228F8A5BB7D99A7751210ADF /* PluginProcessor.cpp */ = {isa = PBXBuildFile; fileRef = F305F2194419B3A1995DAA56; };
+		2411C1E91E16C7E065D53B1A /* IOKit.framework */ = {isa = PBXBuildFile; fileRef = 8A8DFE262DC927395648DF29; };
+		289E36C7A1CA3328DFD2D25C /* CoreAudioKit.framework */ = {isa = PBXBuildFile; fileRef = 22B693775FF02F786B61FAAD; };
+		2EAA4A2C3E9F840D97FBC0A9 /* Accelerate.framework */ = {isa = PBXBuildFile; fileRef = A86BF26CB2B3FC73686675B0; };
+		350B0FC85C96023D3D63C42B /* CoreMIDI.framework */ = {isa = PBXBuildFile; fileRef = E8C1A1E30F31F4A68F4B6470; };
+		36566B2B8A383AF106F31925 /* include_juce_audio_utils.mm */ = {isa = PBXBuildFile; fileRef = 23A76C0F8687316292D974B7; };
+		39B3805B0232B5B749701E55 /* include_juce_audio_devices.mm */ = {isa = PBXBuildFile; fileRef = 4F34364B063909B5F9B0CBE5; };
+		3C6916E05AB47AE726ADB3EC /* WebKit.framework */ = {isa = PBXBuildFile; fileRef = 61571150C4C79AF057440A54; };
+		3DEFE38FD08AB0006C35DD22 /* include_juce_graphics_Sheenbidi.c */ = {isa = PBXBuildFile; fileRef = 239DFFA78A75D78065AECB13; };
+		404E24109203F716C3EE1015 /* include_juce_graphics_libwebp_sharpyuv.c */ = {isa = PBXBuildFile; fileRef = 3A81B61E1657C855C9FBBA60; };
+		40F3C563DDB65A819BD525B4 /* include_juce_audio_processors_headless_lv2_libs.cpp */ = {isa = PBXBuildFile; fileRef = CCB0BA9F0DDAAD99F6B6F773; };
+		4488AFC985D3517645A949B0 /* include_juce_audio_plugin_client_ARA.cpp */ = {isa = PBXBuildFile; fileRef = 76328AEC6DC238D380D19E1A; };
+		4A6E0CF22A41D6543D36F3F5 /* juce_VST3ManifestHelper.cpp */ = {isa = PBXBuildFile; fileRef = B93D2F95A8EDFCABAD31CD02; settings = { COMPILER_FLAGS = "-w -DJUCE_SKIP_PRECOMPILED_HEADER"; }; };
+		4EEF62FEDF208C507A6AFF39 /* VST3 Manifest Helper */ = {isa = PBXBuildFile; fileRef = 03F8E46BD97C08A7203F0E61; };
+		4FE462C10E7DA5F1286DF8E3 /* WebKit.framework */ = {isa = PBXBuildFile; fileRef = 61571150C4C79AF057440A54; };
+		535C151F64416E8075A9DCB3 /* include_juce_gui_extra.mm */ = {isa = PBXBuildFile; fileRef = FDB94B687A20A5CE54054E90; };
+		5483EC4BA4BF59CBC582EE21 /* BinaryData.cpp */ = {isa = PBXBuildFile; fileRef = 8014414A72FEA3F7E3991840; };
+		553CDD2E7C34A814ED889232 /* include_juce_audio_formats_opusfile.c */ = {isa = PBXBuildFile; fileRef = CE005696B5C33A23A3E4CBDF; };
+		57540C37DD72090DFA510C20 /* include_juce_core_zlib.c */ = {isa = PBXBuildFile; fileRef = 6FA57ECBE00AD8162465F2AE; };
+		5EA033ABE1B631D89E6CFCD5 /* include_juce_audio_formats_flac_1.c */ = {isa = PBXBuildFile; fileRef = AFB2FDEC543F5F2BACD22741; };
+		684D8AC5C94DB5F81F15A205 /* include_juce_graphics_libwebp_dsp_enc.c */ = {isa = PBXBuildFile; fileRef = 46369527D2A8DC30593CFD42; };
+		6BAC2183F9A81A285A462FDC /* RecentFilesMenuTemplate.nib */ = {isa = PBXBuildFile; fileRef = C3F3D92355760D789173B8E2; };
+		6D8D36C00357108D1C5FB4B0 /* include_juce_gui_basics.mm */ = {isa = PBXBuildFile; fileRef = B35233A48E49BFAA438DC4C1; };
+		6E7C498FADA143C4B8F44F6C /* include_juce_data_structures.mm */ = {isa = PBXBuildFile; fileRef = 2705590994EC007C7C056299; };
+		7288AC8DD5C5010C898A299B /* VST3 */ = {isa = PBXBuildFile; fileRef = F26CA3CC84A76BB5F191A0BF; };
+		76F09D99E34F92E98D409C39 /* Metal.framework */ = {isa = PBXBuildFile; fileRef = ECD42D48A78422F047F1086A; settings = { ATTRIBUTES = (Weak, ); }; };
+		771A75BC5A3D79EBD5786C57 /* GainProcessor.cpp */ = {isa = PBXBuildFile; fileRef = 0FB4A1D96693420EB9867A7B; };
+		77CB3182B4BF422700E648D6 /* include_juce_audio_formats_ogg.c */ = {isa = PBXBuildFile; fileRef = E4C90559E4C78F134E7ADB32; };
+		79A98F3BBD625AF2390320D2 /* PluginEditor.cpp */ = {isa = PBXBuildFile; fileRef = D46C33E7EAA32F90FA27BA1C; };
+		7A3302CD9B4CE1A4032EABCC /* include_juce_events.mm */ = {isa = PBXBuildFile; fileRef = 6034927AA58869C0308B9B0A; };
+		7A3F12E78660FA0BD13A1732 /* include_juce_graphics_libwebp_dsp_enc_sse41.c */ = {isa = PBXBuildFile; fileRef = 5824255A5F39EDB73C2297AA; };
+		7F53285046E97803D1D6FDD3 /* QuartzCore.framework */ = {isa = PBXBuildFile; fileRef = 4D73CE32D626F8792052FE5C; };
+		80E2E9F0F92E93E9354F3638 /* include_juce_graphics_Harfbuzz.cpp */ = {isa = PBXBuildFile; fileRef = 1E6B7BAF7795848748D8E3B2; };
+		81C3A835FDC99CA55A7C139E /* include_juce_graphics_libwebp_dsp_dec.c */ = {isa = PBXBuildFile; fileRef = 2060F298E16A9320B4242B86; };
+		827CFCD40269A28500616C4F /* Accelerate.framework */ = {isa = PBXBuildFile; fileRef = A86BF26CB2B3FC73686675B0; };
+		845F8D0A6FC37DDF95C5BD2D /* include_juce_audio_plugin_client_VST3.mm */ = {isa = PBXBuildFile; fileRef = CC8176EFA5CC26A6C6FF5781; };
+		8AB5768856F41F59BE981A5F /* include_juce_audio_formats_flac_2.c */ = {isa = PBXBuildFile; fileRef = 88117C676440B338000AC27A; };
+		8AE921DEB4082878212F6FE5 /* include_juce_audio_basics.mm */ = {isa = PBXBuildFile; fileRef = 3CB3D495F7536E7AFCE90AE2; };
+		8E0799163DE0708A360B7D88 /* include_juce_gui_basics_5.cpp */ = {isa = PBXBuildFile; fileRef = A6ED9763DA6B1FD2A683BB59; };
+		8E2A2DF7C98F10C8FF2D3BC8 /* include_juce_graphics_libjpg_3.c */ = {isa = PBXBuildFile; fileRef = B3F551A0F9CD36FDE2AE47F0; };
+		90F26BF0AF0FEDC25508F34D /* Foundation.framework */ = {isa = PBXBuildFile; fileRef = D7B503D0E44428093F27E587; };
+		92678FA3FE5D0771F334FD31 /* include_juce_gui_basics_3.cpp */ = {isa = PBXBuildFile; fileRef = 0F6FDF0DCE6A785EA552EEAF; };
+		937D75C9202C71344017407B /* include_juce_graphics_libwebp_enc.c */ = {isa = PBXBuildFile; fileRef = 820B7D8D48E628919012A417; };
+		9A2C24309361DF840F80579D /* MetalKit.framework */ = {isa = PBXBuildFile; fileRef = BD6D5BEDBB8D64E9C97E6F79; settings = { ATTRIBUTES = (Weak, ); }; };
+		9A9D0F6088A0FA5D6FE96214 /* QuartzCore.framework */ = {isa = PBXBuildFile; fileRef = 4D73CE32D626F8792052FE5C; };
+		9D718BA16C7C400E896AFAAA /* include_juce_graphics_libwebp_dsp_enc_avx2.c */ = {isa = PBXBuildFile; fileRef = CAEFABEE25233126D118A701; };
+		9EB826FCFD8C18190F47FB15 /* include_juce_audio_processors_headless_ara.cpp */ = {isa = PBXBuildFile; fileRef = 5BD474741BF3A9B8B28F3267; };
+		9FC266B6342441B467049FF5 /* Cocoa.framework */ = {isa = PBXBuildFile; fileRef = 131909E40C0D40B56FE886C3; };
+		9FF57D1317FE4CAAF8ED8213 /* include_juce_graphics_lunasvg.c */ = {isa = PBXBuildFile; fileRef = 1539D0ED736861755E712902; };
+		A0772FF69504C54264955A41 /* include_juce_graphics_libwebp_utils.c */ = {isa = PBXBuildFile; fileRef = BC92F0548E0B961B6862642D; };
+		A0BE52C2A3809B221B00360D /* include_juce_audio_formats.mm */ = {isa = PBXBuildFile; fileRef = BEE45B111EC4B560AD7BB35A; };
+		A3049E7C844589E594E94E4D /* include_juce_graphics_libwebp_dsp_dec_sse41.c */ = {isa = PBXBuildFile; fileRef = E1B10D305045CAF95EFC898F; };
+		A5B0DFC0DC9B81DD66C5036D /* AudioToolbox.framework */ = {isa = PBXBuildFile; fileRef = 44FDEFBE1868536A7E1520A4; };
+		A9ECDAAD7D44933308F647D6 /* Security.framework */ = {isa = PBXBuildFile; fileRef = 95A84AF6CBB83E89594CB945; };
+		AC079CAC5F696AD43AAD2144 /* include_juce_core_CompilationTime.cpp */ = {isa = PBXBuildFile; fileRef = 8BBAA13CBC213B86EBA86C28; };
+		AF74936DC1C947D6F5786FB7 /* MetalKit.framework */ = {isa = PBXBuildFile; fileRef = BD6D5BEDBB8D64E9C97E6F79; settings = { ATTRIBUTES = (Weak, ); }; };
+		B1B38091008A74175B514D2B /* Shared Code */ = {isa = PBXBuildFile; fileRef = E27888C1790D345660A79F81; };
+		B8406D3668100C21137C366E /* CoreAudio.framework */ = {isa = PBXBuildFile; fileRef = B5EB5987D1A2458734D8118F; };
+		B8990210D96894E91F5DDEEC /* include_juce_graphics_libjpg_2.c */ = {isa = PBXBuildFile; fileRef = 474056481B83FAC20F9F6837; };
+		B8C0DDD51929798FBC3F323E /* Metal.framework */ = {isa = PBXBuildFile; fileRef = ECD42D48A78422F047F1086A; settings = { ATTRIBUTES = (Weak, ); }; };
+		C19344FD2366F6C88DB3E3A5 /* include_juce_audio_processors.mm */ = {isa = PBXBuildFile; fileRef = 07E0C1B419C8F21050AA1951; };
+		CFB896B664B86E210DFF52C9 /* include_juce_graphics_libwebp_dsp_dec_avx2.c */ = {isa = PBXBuildFile; fileRef = 04996A5EB195AD849C0D053A; };
+		D0BCAE1592E157696F010AEA /* include_juce_audio_processors_headless.mm */ = {isa = PBXBuildFile; fileRef = 11A7C5150F5229A6A8C91481; };
+		D79FF395B05BB05F6D317644 /* CoreAudio.framework */ = {isa = PBXBuildFile; fileRef = B5EB5987D1A2458734D8118F; };
+		E393BF572816C67BEE200DBB /* IOKit.framework */ = {isa = PBXBuildFile; fileRef = 8A8DFE262DC927395648DF29; };
+		E792CBC35A229128080D769B /* include_juce_graphics_libjpg_1.c */ = {isa = PBXBuildFile; fileRef = 7514E0ED2D673D10AD0654B9; };
+		EA934A96E964F1F90722AD22 /* Security.framework */ = {isa = PBXBuildFile; fileRef = 95A84AF6CBB83E89594CB945; };
+		EB07CF5CD585313700DBC111 /* include_juce_audio_formats_vorbis.c */ = {isa = PBXBuildFile; fileRef = 8588CA1246628A1E06EC75B7; };
+		F06BB786A7842F9B4B1ABE34 /* include_juce_audio_formats_opus.c */ = {isa = PBXBuildFile; fileRef = 686F38E76CE07F0FA23EF1D4; };
+		F08ECFB8EF0B3FFFE542CE09 /* include_juce_gui_basics_4.cpp */ = {isa = PBXBuildFile; fileRef = AA46111ACF712A9DC4B0B660; };
+		F410382B65CE5E21708924CA /* Foundation.framework */ = {isa = PBXBuildFile; fileRef = D7B503D0E44428093F27E587; };
+		FD1279BB9A12FF80FE09B9B0 /* CoreMIDI.framework */ = {isa = PBXBuildFile; fileRef = E8C1A1E30F31F4A68F4B6470; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		028FB5434D65223E1EE58DD1 /* include_juce_graphics_libpng.c */ /* include_juce_graphics_libpng.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libpng.c; path = ../../JuceLibraryCode/include_juce_graphics_libpng.c; sourceTree = SOURCE_ROOT; };
+		03F8E46BD97C08A7203F0E61 /* VST3 Manifest Helper */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = juce_vst3_helper; sourceTree = BUILT_PRODUCTS_DIR; };
+		04996A5EB195AD849C0D053A /* include_juce_graphics_libwebp_dsp_dec_avx2.c */ /* include_juce_graphics_libwebp_dsp_dec_avx2.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_dsp_dec_avx2.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_dsp_dec_avx2.c; sourceTree = SOURCE_ROOT; };
+		07090C48D18C43ABD9427504 /* include_juce_gui_basics_2.cpp */ /* include_juce_gui_basics_2.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_gui_basics_2.cpp; path = ../../JuceLibraryCode/include_juce_gui_basics_2.cpp; sourceTree = SOURCE_ROOT; };
+		07E0C1B419C8F21050AA1951 /* include_juce_audio_processors.mm */ /* include_juce_audio_processors.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_audio_processors.mm; path = ../../JuceLibraryCode/include_juce_audio_processors.mm; sourceTree = SOURCE_ROOT; };
+		0F6FDF0DCE6A785EA552EEAF /* include_juce_gui_basics_3.cpp */ /* include_juce_gui_basics_3.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_gui_basics_3.cpp; path = ../../JuceLibraryCode/include_juce_gui_basics_3.cpp; sourceTree = SOURCE_ROOT; };
+		0FB4A1D96693420EB9867A7B /* GainProcessor.cpp */ /* GainProcessor.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = GainProcessor.cpp; path = ../../Source/DSP/GainProcessor.cpp; sourceTree = SOURCE_ROOT; };
+		11A7C5150F5229A6A8C91481 /* include_juce_audio_processors_headless.mm */ /* include_juce_audio_processors_headless.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_audio_processors_headless.mm; path = ../../JuceLibraryCode/include_juce_audio_processors_headless.mm; sourceTree = SOURCE_ROOT; };
+		131909E40C0D40B56FE886C3 /* Cocoa.framework */ /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		1539D0ED736861755E712902 /* include_juce_graphics_lunasvg.c */ /* include_juce_graphics_lunasvg.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_lunasvg.c; path = ../../JuceLibraryCode/include_juce_graphics_lunasvg.c; sourceTree = SOURCE_ROOT; };
+		1E5B5533902424F638CA1770 /* Info-VST3_Manifest_Helper.plist */ /* Info-VST3_Manifest_Helper.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info-VST3_Manifest_Helper.plist"; path = "Info-VST3_Manifest_Helper.plist"; sourceTree = SOURCE_ROOT; };
+		1E6B7BAF7795848748D8E3B2 /* include_juce_graphics_Harfbuzz.cpp */ /* include_juce_graphics_Harfbuzz.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_graphics_Harfbuzz.cpp; path = ../../JuceLibraryCode/include_juce_graphics_Harfbuzz.cpp; sourceTree = SOURCE_ROOT; };
+		2060F298E16A9320B4242B86 /* include_juce_graphics_libwebp_dsp_dec.c */ /* include_juce_graphics_libwebp_dsp_dec.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_dsp_dec.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_dsp_dec.c; sourceTree = SOURCE_ROOT; };
+		20F170C89DF52860B31875F9 /* Info-VST3.plist */ /* Info-VST3.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info-VST3.plist"; path = "Info-VST3.plist"; sourceTree = SOURCE_ROOT; };
+		22B693775FF02F786B61FAAD /* CoreAudioKit.framework */ /* CoreAudioKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudioKit.framework; path = System/Library/Frameworks/CoreAudioKit.framework; sourceTree = SDKROOT; };
+		239DFFA78A75D78065AECB13 /* include_juce_graphics_Sheenbidi.c */ /* include_juce_graphics_Sheenbidi.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_Sheenbidi.c; path = ../../JuceLibraryCode/include_juce_graphics_Sheenbidi.c; sourceTree = SOURCE_ROOT; };
+		23A76C0F8687316292D974B7 /* include_juce_audio_utils.mm */ /* include_juce_audio_utils.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_audio_utils.mm; path = ../../JuceLibraryCode/include_juce_audio_utils.mm; sourceTree = SOURCE_ROOT; };
+		2705590994EC007C7C056299 /* include_juce_data_structures.mm */ /* include_juce_data_structures.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_data_structures.mm; path = ../../JuceLibraryCode/include_juce_data_structures.mm; sourceTree = SOURCE_ROOT; };
+		3A81B61E1657C855C9FBBA60 /* include_juce_graphics_libwebp_sharpyuv.c */ /* include_juce_graphics_libwebp_sharpyuv.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_sharpyuv.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_sharpyuv.c; sourceTree = SOURCE_ROOT; };
+		3C61AD401443BBD1422712AA /* BinaryData.h */ /* BinaryData.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = BinaryData.h; path = ../../JuceLibraryCode/BinaryData.h; sourceTree = SOURCE_ROOT; };
+		3CB3D495F7536E7AFCE90AE2 /* include_juce_audio_basics.mm */ /* include_juce_audio_basics.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_audio_basics.mm; path = ../../JuceLibraryCode/include_juce_audio_basics.mm; sourceTree = SOURCE_ROOT; };
+		40EDFCB517A71F765E447DD7 /* juce_events */ /* juce_events */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_events; path = "~/JUCE/modules/juce_events"; sourceTree = "<absolute>"; };
+		44FDEFBE1868536A7E1520A4 /* AudioToolbox.framework */ /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		46369527D2A8DC30593CFD42 /* include_juce_graphics_libwebp_dsp_enc.c */ /* include_juce_graphics_libwebp_dsp_enc.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_dsp_enc.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_dsp_enc.c; sourceTree = SOURCE_ROOT; };
+		474056481B83FAC20F9F6837 /* include_juce_graphics_libjpg_2.c */ /* include_juce_graphics_libjpg_2.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libjpg_2.c; path = ../../JuceLibraryCode/include_juce_graphics_libjpg_2.c; sourceTree = SOURCE_ROOT; };
+		474E72B3CCEE837F5D1BDF57 /* juce_core */ /* juce_core */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_core; path = "~/JUCE/modules/juce_core"; sourceTree = "<absolute>"; };
+		497E645FC471193019AB4C0B /* include_juce_core.mm */ /* include_juce_core.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_core.mm; path = ../../JuceLibraryCode/include_juce_core.mm; sourceTree = SOURCE_ROOT; };
+		4D73CE32D626F8792052FE5C /* QuartzCore.framework */ /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		4F34364B063909B5F9B0CBE5 /* include_juce_audio_devices.mm */ /* include_juce_audio_devices.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_audio_devices.mm; path = ../../JuceLibraryCode/include_juce_audio_devices.mm; sourceTree = SOURCE_ROOT; };
+		51029ED45FD7655E3979E1B1 /* juce_audio_devices */ /* juce_audio_devices */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_audio_devices; path = "~/JUCE/modules/juce_audio_devices"; sourceTree = "<absolute>"; };
+		5621A75CC602FF1C2E4659A3 /* JucePluginDefines.h */ /* JucePluginDefines.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = JucePluginDefines.h; path = ../../JuceLibraryCode/JucePluginDefines.h; sourceTree = SOURCE_ROOT; };
+		5824255A5F39EDB73C2297AA /* include_juce_graphics_libwebp_dsp_enc_sse41.c */ /* include_juce_graphics_libwebp_dsp_enc_sse41.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_dsp_enc_sse41.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_dsp_enc_sse41.c; sourceTree = SOURCE_ROOT; };
+		58BA5F233D8B467A6E086C01 /* LevelSource.h */ /* LevelSource.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LevelSource.h; path = ../../Source/DSP/LevelSource.h; sourceTree = SOURCE_ROOT; };
+		5A349AF32274A5E1A2024FE2 /* juce_audio_plugin_client */ /* juce_audio_plugin_client */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_audio_plugin_client; path = "~/JUCE/modules/juce_audio_plugin_client"; sourceTree = "<absolute>"; };
+		5BAE47C9AA91D1A91DBF6DA4 /* juce_audio_processors */ /* juce_audio_processors */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_audio_processors; path = "~/JUCE/modules/juce_audio_processors"; sourceTree = "<absolute>"; };
+		5BD474741BF3A9B8B28F3267 /* include_juce_audio_processors_headless_ara.cpp */ /* include_juce_audio_processors_headless_ara.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_audio_processors_headless_ara.cpp; path = ../../JuceLibraryCode/include_juce_audio_processors_headless_ara.cpp; sourceTree = SOURCE_ROOT; };
+		6034927AA58869C0308B9B0A /* include_juce_events.mm */ /* include_juce_events.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_events.mm; path = ../../JuceLibraryCode/include_juce_events.mm; sourceTree = SOURCE_ROOT; };
+		61571150C4C79AF057440A54 /* WebKit.framework */ /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		686F38E76CE07F0FA23EF1D4 /* include_juce_audio_formats_opus.c */ /* include_juce_audio_formats_opus.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_audio_formats_opus.c; path = ../../JuceLibraryCode/include_juce_audio_formats_opus.c; sourceTree = SOURCE_ROOT; };
+		6BC0556434F06F75948D9857 /* PluginEditor.h */ /* PluginEditor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = PluginEditor.h; path = ../../Source/PluginEditor.h; sourceTree = SOURCE_ROOT; };
+		6EE14CD4E83FC6A44C5D38BC /* juce_audio_basics */ /* juce_audio_basics */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_audio_basics; path = "~/JUCE/modules/juce_audio_basics"; sourceTree = "<absolute>"; };
+		6FA57ECBE00AD8162465F2AE /* include_juce_core_zlib.c */ /* include_juce_core_zlib.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_core_zlib.c; path = ../../JuceLibraryCode/include_juce_core_zlib.c; sourceTree = SOURCE_ROOT; };
+		72F34D02824CE753EC3CDC4E /* juce_graphics */ /* juce_graphics */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_graphics; path = "~/JUCE/modules/juce_graphics"; sourceTree = "<absolute>"; };
+		7514E0ED2D673D10AD0654B9 /* include_juce_graphics_libjpg_1.c */ /* include_juce_graphics_libjpg_1.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libjpg_1.c; path = ../../JuceLibraryCode/include_juce_graphics_libjpg_1.c; sourceTree = SOURCE_ROOT; };
+		76328AEC6DC238D380D19E1A /* include_juce_audio_plugin_client_ARA.cpp */ /* include_juce_audio_plugin_client_ARA.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_audio_plugin_client_ARA.cpp; path = ../../JuceLibraryCode/include_juce_audio_plugin_client_ARA.cpp; sourceTree = SOURCE_ROOT; };
+		7DF72FEC8A1422771BFEB90E /* DiscRecording.framework */ /* DiscRecording.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DiscRecording.framework; path = System/Library/Frameworks/DiscRecording.framework; sourceTree = SDKROOT; };
+		8014414A72FEA3F7E3991840 /* BinaryData.cpp */ /* BinaryData.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = BinaryData.cpp; path = ../../JuceLibraryCode/BinaryData.cpp; sourceTree = SOURCE_ROOT; };
+		820B7D8D48E628919012A417 /* include_juce_graphics_libwebp_enc.c */ /* include_juce_graphics_libwebp_enc.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_enc.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_enc.c; sourceTree = SOURCE_ROOT; };
+		8588CA1246628A1E06EC75B7 /* include_juce_audio_formats_vorbis.c */ /* include_juce_audio_formats_vorbis.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_audio_formats_vorbis.c; path = ../../JuceLibraryCode/include_juce_audio_formats_vorbis.c; sourceTree = SOURCE_ROOT; };
+		88117C676440B338000AC27A /* include_juce_audio_formats_flac_2.c */ /* include_juce_audio_formats_flac_2.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_audio_formats_flac_2.c; path = ../../JuceLibraryCode/include_juce_audio_formats_flac_2.c; sourceTree = SOURCE_ROOT; };
+		8A8DFE262DC927395648DF29 /* IOKit.framework */ /* IOKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = IOKit.framework; path = System/Library/Frameworks/IOKit.framework; sourceTree = SDKROOT; };
+		8B077D4500E2EA821AE99245 /* Theme.h */ /* Theme.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = Theme.h; path = ../../Source/UI/Theme.h; sourceTree = SOURCE_ROOT; };
+		8B2493D5319E7281C8A13342 /* GainLabLookAndFeel.h */ /* GainLabLookAndFeel.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = GainLabLookAndFeel.h; path = ../../Source/UI/GainLabLookAndFeel.h; sourceTree = SOURCE_ROOT; };
+		8BBAA13CBC213B86EBA86C28 /* include_juce_core_CompilationTime.cpp */ /* include_juce_core_CompilationTime.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_core_CompilationTime.cpp; path = ../../JuceLibraryCode/include_juce_core_CompilationTime.cpp; sourceTree = SOURCE_ROOT; };
+		8DEFF1DE68381F740C831D2C /* LevelMeter.h */ /* LevelMeter.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LevelMeter.h; path = ../../Source/UI/LevelMeter.h; sourceTree = SOURCE_ROOT; };
+		95A84AF6CBB83E89594CB945 /* Security.framework */ /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		99649F3701894973A194800E /* GainProcessor.h */ /* GainProcessor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = GainProcessor.h; path = ../../Source/DSP/GainProcessor.h; sourceTree = SOURCE_ROOT; };
+		A1347FF02DB7820DF2B8D8AC /* JuceHeader.h */ /* JuceHeader.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = JuceHeader.h; path = ../../JuceLibraryCode/JuceHeader.h; sourceTree = SOURCE_ROOT; };
+		A1ED6D2E9CE8931CCAE38461 /* juce_gui_extra */ /* juce_gui_extra */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_gui_extra; path = "~/JUCE/modules/juce_gui_extra"; sourceTree = "<absolute>"; };
+		A41C49FE32F2D7BEDA3FF2B4 /* PluginParameters.h */ /* PluginParameters.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = PluginParameters.h; path = ../../Source/Parameters/PluginParameters.h; sourceTree = SOURCE_ROOT; };
+		A6ED9763DA6B1FD2A683BB59 /* include_juce_gui_basics_5.cpp */ /* include_juce_gui_basics_5.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_gui_basics_5.cpp; path = ../../JuceLibraryCode/include_juce_gui_basics_5.cpp; sourceTree = SOURCE_ROOT; };
+		A86BF26CB2B3FC73686675B0 /* Accelerate.framework */ /* Accelerate.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Accelerate.framework; path = System/Library/Frameworks/Accelerate.framework; sourceTree = SDKROOT; };
+		AA46111ACF712A9DC4B0B660 /* include_juce_gui_basics_4.cpp */ /* include_juce_gui_basics_4.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_gui_basics_4.cpp; path = ../../JuceLibraryCode/include_juce_gui_basics_4.cpp; sourceTree = SOURCE_ROOT; };
+		AEEA24662359F1AB9ECCA624 /* include_juce_graphics.mm */ /* include_juce_graphics.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_graphics.mm; path = ../../JuceLibraryCode/include_juce_graphics.mm; sourceTree = SOURCE_ROOT; };
+		AFB2FDEC543F5F2BACD22741 /* include_juce_audio_formats_flac_1.c */ /* include_juce_audio_formats_flac_1.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_audio_formats_flac_1.c; path = ../../JuceLibraryCode/include_juce_audio_formats_flac_1.c; sourceTree = SOURCE_ROOT; };
+		B206F77BCEDA747BD06D012C /* juce_gui_basics */ /* juce_gui_basics */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_gui_basics; path = "~/JUCE/modules/juce_gui_basics"; sourceTree = "<absolute>"; };
+		B35233A48E49BFAA438DC4C1 /* include_juce_gui_basics.mm */ /* include_juce_gui_basics.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_gui_basics.mm; path = ../../JuceLibraryCode/include_juce_gui_basics.mm; sourceTree = SOURCE_ROOT; };
+		B3F551A0F9CD36FDE2AE47F0 /* include_juce_graphics_libjpg_3.c */ /* include_juce_graphics_libjpg_3.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libjpg_3.c; path = ../../JuceLibraryCode/include_juce_graphics_libjpg_3.c; sourceTree = SOURCE_ROOT; };
+		B4E5B5CC5BB9E4C9A55F180C /* UbuntuSans-Regular.ttf */ /* UbuntuSans-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file.ttf; name = "UbuntuSans-Regular.ttf"; path = "../../Source/Resource/UbuntuSans-Regular.ttf"; sourceTree = SOURCE_ROOT; };
+		B5EB5987D1A2458734D8118F /* CoreAudio.framework */ /* CoreAudio.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAudio.framework; path = System/Library/Frameworks/CoreAudio.framework; sourceTree = SDKROOT; };
+		B90160C88CACCB0F7C26C76F /* juce_audio_formats */ /* juce_audio_formats */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_audio_formats; path = "~/JUCE/modules/juce_audio_formats"; sourceTree = "<absolute>"; };
+		B93D2F95A8EDFCABAD31CD02 /* juce_VST3ManifestHelper.cpp */ /* juce_VST3ManifestHelper.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = juce_VST3ManifestHelper.cpp; path = "$(HOME)/JUCE/modules/juce_audio_plugin_client/VST3/juce_VST3ManifestHelper.cpp"; sourceTree = "<absolute>"; };
+		BC92F0548E0B961B6862642D /* include_juce_graphics_libwebp_utils.c */ /* include_juce_graphics_libwebp_utils.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_utils.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_utils.c; sourceTree = SOURCE_ROOT; };
+		BD6D5BEDBB8D64E9C97E6F79 /* MetalKit.framework */ /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		BEE45B111EC4B560AD7BB35A /* include_juce_audio_formats.mm */ /* include_juce_audio_formats.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_audio_formats.mm; path = ../../JuceLibraryCode/include_juce_audio_formats.mm; sourceTree = SOURCE_ROOT; };
+		C3F3D92355760D789173B8E2 /* RecentFilesMenuTemplate.nib */ /* RecentFilesMenuTemplate.nib */ = {isa = PBXFileReference; lastKnownFileType = file.nib; name = RecentFilesMenuTemplate.nib; path = RecentFilesMenuTemplate.nib; sourceTree = SOURCE_ROOT; };
+		C61DB75B88CEE85B0BE2E45A /* juce_data_structures */ /* juce_data_structures */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_data_structures; path = "~/JUCE/modules/juce_data_structures"; sourceTree = "<absolute>"; };
+		CAEFABEE25233126D118A701 /* include_juce_graphics_libwebp_dsp_enc_avx2.c */ /* include_juce_graphics_libwebp_dsp_enc_avx2.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_dsp_enc_avx2.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_dsp_enc_avx2.c; sourceTree = SOURCE_ROOT; };
+		CC8176EFA5CC26A6C6FF5781 /* include_juce_audio_plugin_client_VST3.mm */ /* include_juce_audio_plugin_client_VST3.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_audio_plugin_client_VST3.mm; path = ../../JuceLibraryCode/include_juce_audio_plugin_client_VST3.mm; sourceTree = SOURCE_ROOT; };
+		CCB0BA9F0DDAAD99F6B6F773 /* include_juce_audio_processors_headless_lv2_libs.cpp */ /* include_juce_audio_processors_headless_lv2_libs.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = include_juce_audio_processors_headless_lv2_libs.cpp; path = ../../JuceLibraryCode/include_juce_audio_processors_headless_lv2_libs.cpp; sourceTree = SOURCE_ROOT; };
+		CE005696B5C33A23A3E4CBDF /* include_juce_audio_formats_opusfile.c */ /* include_juce_audio_formats_opusfile.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_audio_formats_opusfile.c; path = ../../JuceLibraryCode/include_juce_audio_formats_opusfile.c; sourceTree = SOURCE_ROOT; };
+		D46C33E7EAA32F90FA27BA1C /* PluginEditor.cpp */ /* PluginEditor.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = PluginEditor.cpp; path = ../../Source/PluginEditor.cpp; sourceTree = SOURCE_ROOT; };
+		D7B503D0E44428093F27E587 /* Foundation.framework */ /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		E1B10D305045CAF95EFC898F /* include_juce_graphics_libwebp_dsp_dec_sse41.c */ /* include_juce_graphics_libwebp_dsp_dec_sse41.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_dsp_dec_sse41.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_dsp_dec_sse41.c; sourceTree = SOURCE_ROOT; };
+		E27888C1790D345660A79F81 /* Shared Code */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libGainLab.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		E4C90559E4C78F134E7ADB32 /* include_juce_audio_formats_ogg.c */ /* include_juce_audio_formats_ogg.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_audio_formats_ogg.c; path = ../../JuceLibraryCode/include_juce_audio_formats_ogg.c; sourceTree = SOURCE_ROOT; };
+		E79B13205347D40C4D4E041B /* PluginProcessor.h */ /* PluginProcessor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = PluginProcessor.h; path = ../../Source/PluginProcessor.h; sourceTree = SOURCE_ROOT; };
+		E8C1A1E30F31F4A68F4B6470 /* CoreMIDI.framework */ /* CoreMIDI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMIDI.framework; path = System/Library/Frameworks/CoreMIDI.framework; sourceTree = SDKROOT; };
+		ECD42D48A78422F047F1086A /* Metal.framework */ /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		F1CC49A7514384FB7014741B /* include_juce_graphics_libwebp_dec.c */ /* include_juce_graphics_libwebp_dec.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = include_juce_graphics_libwebp_dec.c; path = ../../JuceLibraryCode/include_juce_graphics_libwebp_dec.c; sourceTree = SOURCE_ROOT; };
+		F26CA3CC84A76BB5F191A0BF /* VST3 */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GainLab.vst3; sourceTree = BUILT_PRODUCTS_DIR; };
+		F305F2194419B3A1995DAA56 /* PluginProcessor.cpp */ /* PluginProcessor.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = PluginProcessor.cpp; path = ../../Source/PluginProcessor.cpp; sourceTree = SOURCE_ROOT; };
+		F314ABDCDDAEABB822711D85 /* juce_audio_utils */ /* juce_audio_utils */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_audio_utils; path = "~/JUCE/modules/juce_audio_utils"; sourceTree = "<absolute>"; };
+		F60B4C9BCF76A4958AE246C9 /* juce_audio_processors_headless */ /* juce_audio_processors_headless */ = {isa = PBXFileReference; lastKnownFileType = folder; name = juce_audio_processors_headless; path = "~/JUCE/modules/juce_audio_processors_headless"; sourceTree = "<absolute>"; };
+		FDB94B687A20A5CE54054E90 /* include_juce_gui_extra.mm */ /* include_juce_gui_extra.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = include_juce_gui_extra.mm; path = ../../JuceLibraryCode/include_juce_gui_extra.mm; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3E3A4A5DC3A400C50EDFF92C = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				827CFCD40269A28500616C4F,
+				1B502E4D8BAD05FCC8C1F4A4,
+				118042E5017B603453BF2920,
+				D79FF395B05BB05F6D317644,
+				1079B782F4B212FA10067497,
+				350B0FC85C96023D3D63C42B,
+				1778BD8FAE1603114E8BF155,
+				F410382B65CE5E21708924CA,
+				2411C1E91E16C7E065D53B1A,
+				7F53285046E97803D1D6FDD3,
+				EA934A96E964F1F90722AD22,
+				4FE462C10E7DA5F1286DF8E3,
+				B8C0DDD51929798FBC3F323E,
+				9A2C24309361DF840F80579D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8605A3B004A2CA361E5BC17 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2EAA4A2C3E9F840D97FBC0A9,
+				A5B0DFC0DC9B81DD66C5036D,
+				9FC266B6342441B467049FF5,
+				B8406D3668100C21137C366E,
+				289E36C7A1CA3328DFD2D25C,
+				FD1279BB9A12FF80FE09B9B0,
+				0E6037D3156AAFF5B37E4B87,
+				90F26BF0AF0FEDC25508F34D,
+				E393BF572816C67BEE200DBB,
+				9A9D0F6088A0FA5D6FE96214,
+				A9ECDAAD7D44933308F647D6,
+				3C6916E05AB47AE726ADB3EC,
+				76F09D99E34F92E98D409C39,
+				AF74936DC1C947D6F5786FB7,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		001D966260EE57A25E3E67ED /* JUCE Library Code */ = {
+			isa = PBXGroup;
+			children = (
+				8014414A72FEA3F7E3991840,
+				3C61AD401443BBD1422712AA,
+				3CB3D495F7536E7AFCE90AE2,
+				4F34364B063909B5F9B0CBE5,
+				BEE45B111EC4B560AD7BB35A,
+				AFB2FDEC543F5F2BACD22741,
+				88117C676440B338000AC27A,
+				E4C90559E4C78F134E7ADB32,
+				686F38E76CE07F0FA23EF1D4,
+				CE005696B5C33A23A3E4CBDF,
+				8588CA1246628A1E06EC75B7,
+				76328AEC6DC238D380D19E1A,
+				CC8176EFA5CC26A6C6FF5781,
+				07E0C1B419C8F21050AA1951,
+				11A7C5150F5229A6A8C91481,
+				5BD474741BF3A9B8B28F3267,
+				CCB0BA9F0DDAAD99F6B6F773,
+				23A76C0F8687316292D974B7,
+				497E645FC471193019AB4C0B,
+				8BBAA13CBC213B86EBA86C28,
+				6FA57ECBE00AD8162465F2AE,
+				2705590994EC007C7C056299,
+				6034927AA58869C0308B9B0A,
+				AEEA24662359F1AB9ECCA624,
+				1E6B7BAF7795848748D8E3B2,
+				7514E0ED2D673D10AD0654B9,
+				474056481B83FAC20F9F6837,
+				B3F551A0F9CD36FDE2AE47F0,
+				028FB5434D65223E1EE58DD1,
+				F1CC49A7514384FB7014741B,
+				2060F298E16A9320B4242B86,
+				04996A5EB195AD849C0D053A,
+				E1B10D305045CAF95EFC898F,
+				46369527D2A8DC30593CFD42,
+				CAEFABEE25233126D118A701,
+				5824255A5F39EDB73C2297AA,
+				820B7D8D48E628919012A417,
+				3A81B61E1657C855C9FBBA60,
+				BC92F0548E0B961B6862642D,
+				1539D0ED736861755E712902,
+				239DFFA78A75D78065AECB13,
+				B35233A48E49BFAA438DC4C1,
+				07090C48D18C43ABD9427504,
+				0F6FDF0DCE6A785EA552EEAF,
+				AA46111ACF712A9DC4B0B660,
+				A6ED9763DA6B1FD2A683BB59,
+				FDB94B687A20A5CE54054E90,
+				A1347FF02DB7820DF2B8D8AC,
+				5621A75CC602FF1C2E4659A3,
+			);
+			name = "JUCE Library Code";
+			sourceTree = "<group>";
+		};
+		12631A70BBEF5B9F6E23A73E /* GainLab */ = {
+			isa = PBXGroup;
+			children = (
+				CCDFA102633AD05B66443A1A,
+				4C1273EAB0A42C42BB79F8E1,
+				2C320E5D1B92D43672445763,
+				D143A2F1F67605EE07E974DD,
+				D46C33E7EAA32F90FA27BA1C,
+				6BC0556434F06F75948D9857,
+				F305F2194419B3A1995DAA56,
+				E79B13205347D40C4D4E041B,
+			);
+			name = GainLab;
+			sourceTree = "<group>";
+		};
+		2C320E5D1B92D43672445763 /* Resource */ = {
+			isa = PBXGroup;
+			children = (
+				B4E5B5CC5BB9E4C9A55F180C,
+			);
+			name = Resource;
+			sourceTree = "<group>";
+		};
+		415372FD94CCF3B78967DBA5 /* JUCE Modules */ = {
+			isa = PBXGroup;
+			children = (
+				6EE14CD4E83FC6A44C5D38BC,
+				51029ED45FD7655E3979E1B1,
+				B90160C88CACCB0F7C26C76F,
+				5A349AF32274A5E1A2024FE2,
+				5BAE47C9AA91D1A91DBF6DA4,
+				F60B4C9BCF76A4958AE246C9,
+				F314ABDCDDAEABB822711D85,
+				474E72B3CCEE837F5D1BDF57,
+				C61DB75B88CEE85B0BE2E45A,
+				40EDFCB517A71F765E447DD7,
+				72F34D02824CE753EC3CDC4E,
+				B206F77BCEDA747BD06D012C,
+				A1ED6D2E9CE8931CCAE38461,
+			);
+			name = "JUCE Modules";
+			sourceTree = "<group>";
+		};
+		4C1273EAB0A42C42BB79F8E1 /* Parameters */ = {
+			isa = PBXGroup;
+			children = (
+				A41C49FE32F2D7BEDA3FF2B4,
+			);
+			name = Parameters;
+			sourceTree = "<group>";
+		};
+		4C96479B004AA4A2BC1E48B8 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				20F170C89DF52860B31875F9,
+				1E5B5533902424F638CA1770,
+				C3F3D92355760D789173B8E2,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		87DC5A23716300D38BFE61F4 /* Source */ = {
+			isa = PBXGroup;
+			children = (
+				12631A70BBEF5B9F6E23A73E,
+				415372FD94CCF3B78967DBA5,
+				001D966260EE57A25E3E67ED,
+				4C96479B004AA4A2BC1E48B8,
+				CA810602494FB5FCF011415C,
+				ACE2F47446DCBECDA2FC8317,
+			);
+			name = Source;
+			sourceTree = "<group>";
+		};
+		ACE2F47446DCBECDA2FC8317 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F26CA3CC84A76BB5F191A0BF,
+				E27888C1790D345660A79F81,
+				03F8E46BD97C08A7203F0E61,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CA810602494FB5FCF011415C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A86BF26CB2B3FC73686675B0,
+				44FDEFBE1868536A7E1520A4,
+				131909E40C0D40B56FE886C3,
+				B5EB5987D1A2458734D8118F,
+				22B693775FF02F786B61FAAD,
+				E8C1A1E30F31F4A68F4B6470,
+				7DF72FEC8A1422771BFEB90E,
+				D7B503D0E44428093F27E587,
+				8A8DFE262DC927395648DF29,
+				4D73CE32D626F8792052FE5C,
+				95A84AF6CBB83E89594CB945,
+				61571150C4C79AF057440A54,
+				ECD42D48A78422F047F1086A,
+				BD6D5BEDBB8D64E9C97E6F79,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CCDFA102633AD05B66443A1A /* DSP */ = {
+			isa = PBXGroup;
+			children = (
+				0FB4A1D96693420EB9867A7B,
+				99649F3701894973A194800E,
+				58BA5F233D8B467A6E086C01,
+			);
+			name = DSP;
+			sourceTree = "<group>";
+		};
+		D143A2F1F67605EE07E974DD /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				8B2493D5319E7281C8A13342,
+				8DEFF1DE68381F740C831D2C,
+				8B077D4500E2EA821AE99245,
+			);
+			name = UI;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5BE8576F3F53B029999C0DAF /* GainLab - VST3 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0AE84AC44D02AD94A397AB74;
+			buildPhases = (
+				36B3597D5214209C9F8DD7F9,
+				B147B9B2A65C99E4FB448BF4,
+				B8605A3B004A2CA361E5BC17,
+				AC2957D5B503CCB8B9B00A43,
+				8D992C0DDCC824381FCB3DB6,
+				2AA5F75171B941C4E9FAF1D3,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				58F88D14C94183D45627CDA4,
+				1A2ED0A61FB3252A7752DA5A,
+			);
+			name = "GainLab - VST3";
+			productName = GainLab;
+			productReference = F26CA3CC84A76BB5F191A0BF;
+			productType = "com.apple.product-type.bundle";
+		};
+		B40D658C62A7D659C9CC52AB /* GainLab - VST3 Manifest Helper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3360820436A0E7BEF2819220;
+			buildPhases = (
+				6E0FE749AEABD64BA67738E5,
+				3E3A4A5DC3A400C50EDFF92C,
+				9FF7740B367096CE7615F50E,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "GainLab - VST3 Manifest Helper";
+			productName = GainLab;
+			productReference = 03F8E46BD97C08A7203F0E61;
+			productType = "com.apple.product-type.tool";
+		};
+		EB3B6F1B71637F9421004674 /* GainLab - Shared Code */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B9F8290C2CFE9D0248EE52C;
+			buildPhases = (
+				8F9F9ECA7E55E86A4517F97A,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "GainLab - Shared Code";
+			productName = GainLab;
+			productReference = E27888C1790D345660A79F81;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C2815C81053B0333A0B0A741 = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2710;
+				ORGANIZATIONNAME = "shrederxz000";
+				TargetAttributes = {
+					5BE8576F3F53B029999C0DAF = {
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 0;
+							};
+							com.apple.HardenedRuntime = {
+								enabled = 0;
+							};
+							com.apple.InAppPurchase = {
+								enabled = 0;
+							};
+							com.apple.InterAppAudio = {
+								enabled = 0;
+							};
+							com.apple.Push = {
+								enabled = 0;
+							};
+							com.apple.Sandbox = {
+								enabled = 0;
+							};
+						};
+					};
+					B40D658C62A7D659C9CC52AB = {
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 0;
+							};
+							com.apple.HardenedRuntime = {
+								enabled = 0;
+							};
+							com.apple.InAppPurchase = {
+								enabled = 0;
+							};
+							com.apple.InterAppAudio = {
+								enabled = 0;
+							};
+							com.apple.Push = {
+								enabled = 0;
+							};
+							com.apple.Sandbox = {
+								enabled = 0;
+							};
+						};
+					};
+					E600CB6119F553D9AFF74487 = {
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 0;
+							};
+							com.apple.HardenedRuntime = {
+								enabled = 0;
+							};
+							com.apple.InAppPurchase = {
+								enabled = 0;
+							};
+							com.apple.InterAppAudio = {
+								enabled = 0;
+							};
+							com.apple.Push = {
+								enabled = 0;
+							};
+							com.apple.Sandbox = {
+								enabled = 0;
+							};
+						};
+					};
+					EB3B6F1B71637F9421004674 = {
+						SystemCapabilities = {
+							com.apple.ApplicationGroups.iOS = {
+								enabled = 0;
+							};
+							com.apple.HardenedRuntime = {
+								enabled = 0;
+							};
+							com.apple.InAppPurchase = {
+								enabled = 0;
+							};
+							com.apple.InterAppAudio = {
+								enabled = 0;
+							};
+							com.apple.Push = {
+								enabled = 0;
+							};
+							com.apple.Sandbox = {
+								enabled = 0;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 9AC37E7C0E3B6D77D35B6EA1;
+			compatibilityVersion = "Xcode 12.0";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 87DC5A23716300D38BFE61F4;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E600CB6119F553D9AFF74487,
+				5BE8576F3F53B029999C0DAF,
+				EB3B6F1B71637F9421004674,
+				B40D658C62A7D659C9CC52AB,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		36B3597D5214209C9F8DD7F9 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6BAC2183F9A81A285A462FDC,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2AA5F75171B941C4E9FAF1D3 /* Install Target */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			name = "Install Target";
+			alwaysOutOfDate = 1;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\n\nif [[ \"${CONFIGURATION}\" == \"Debug\" ]]; then\n  destinationPath=\"${HOME}/Library/Audio/Plug-Ins/VST3/$(basename \"${TARGET_BUILD_DIR}/${WRAPPER_NAME:-${EXECUTABLE_NAME}}\")\"\nfi\n\nif [[ \"${CONFIGURATION}\" == \"Release\" ]]; then\n  destinationPath=\"${HOME}/Library/Audio/Plug-Ins/VST3/$(basename \"${TARGET_BUILD_DIR}/${WRAPPER_NAME:-${EXECUTABLE_NAME}}\")\"\nfi\n\nif [[ -n \"${destinationPath-}\" ]]; then\n  echo Running rm -rf \\\"${destinationPath}\\\"\n  rm -rf \"${destinationPath}\"\n  echo Running ditto \\\"${TARGET_BUILD_DIR}/${WRAPPER_NAME:-${EXECUTABLE_NAME}}\\\" \\\"${destinationPath}\\\"\n  ditto \"${TARGET_BUILD_DIR}/${WRAPPER_NAME:-${EXECUTABLE_NAME}}\" \"${destinationPath}\"\nfi\n";
+		};
+		8D992C0DDCC824381FCB3DB6 /* Sign Target */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			name = "Sign Target";
+			alwaysOutOfDate = 1;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\n\necho Signing Identity:	${EXPANDED_CODE_SIGN_IDENTITY_NAME:-${CODE_SIGN_IDENTITY}}\n\nentitlementsFile=\"${TARGET_TEMP_DIR}/${FULL_PRODUCT_NAME}.xcent\"\n\nif [[ ! -f \"${entitlementsFile}\" ]]; then\n  entitlementsFile=\"\"\nfi\n\necho Entitlements File:	${entitlementsFile:-None}\necho\necho Running codesign --force --sign \\\"${EXPANDED_CODE_SIGN_IDENTITY:-${CODE_SIGN_IDENTITY}}\\\" --verbose=4 --timestamp  ${entitlementsFile:+--entitlements \\\"${entitlementsFile}\\\"} --generate-entitlement-der \\\"${CODESIGNING_FOLDER_PATH}\\\"\ncodesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY:-${CODE_SIGN_IDENTITY}}\" --verbose=4 --timestamp  ${entitlementsFile:+--entitlements \"${entitlementsFile}\"} --generate-entitlement-der \"${CODESIGNING_FOLDER_PATH}\"\necho\necho Running codesign --verify --deep --verbose=4 \\\"${CODESIGNING_FOLDER_PATH}\\\"\ncodesign --verify --deep --verbose=4 \"${CODESIGNING_FOLDER_PATH}\"\n";
+		};
+		9FF7740B367096CE7615F50E /* Sign Target */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			name = "Sign Target";
+			alwaysOutOfDate = 1;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\n\necho Signing Identity:	${EXPANDED_CODE_SIGN_IDENTITY_NAME:-${CODE_SIGN_IDENTITY}}\n\nentitlementsFile=\"${TARGET_TEMP_DIR}/${FULL_PRODUCT_NAME}.xcent\"\n\nif [[ ! -f \"${entitlementsFile}\" ]]; then\n  entitlementsFile=\"\"\nfi\n\necho Entitlements File:	${entitlementsFile:-None}\necho\necho Running codesign --force --sign \\\"${EXPANDED_CODE_SIGN_IDENTITY:-${CODE_SIGN_IDENTITY}}\\\" --verbose=4 --timestamp  ${entitlementsFile:+--entitlements \\\"${entitlementsFile}\\\"} --generate-entitlement-der \\\"${CODESIGNING_FOLDER_PATH}\\\"\ncodesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY:-${CODE_SIGN_IDENTITY}}\" --verbose=4 --timestamp  ${entitlementsFile:+--entitlements \"${entitlementsFile}\"} --generate-entitlement-der \"${CODESIGNING_FOLDER_PATH}\"\necho\necho Running codesign --verify --deep --verbose=4 \\\"${CODESIGNING_FOLDER_PATH}\\\"\ncodesign --verify --deep --verbose=4 \"${CODESIGNING_FOLDER_PATH}\"\n";
+		};
+		AC2957D5B503CCB8B9B00A43 /* Create VST3 Manifest */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			name = "Create VST3 Manifest";
+			alwaysOutOfDate = 1;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\n\necho Running \\\"${CONFIGURATION_BUILD_DIR}/juce_vst3_helper\\\" \\> \\\"${CONFIGURATION_BUILD_DIR}/${WRAPPER_NAME}/Contents/Resources/moduleinfo.json\\\"\n\"${CONFIGURATION_BUILD_DIR}/juce_vst3_helper\" > \"${CONFIGURATION_BUILD_DIR}/${WRAPPER_NAME}/Contents/Resources/moduleinfo.json\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6E0FE749AEABD64BA67738E5 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4A6E0CF22A41D6543D36F3F5,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F9F9ECA7E55E86A4517F97A = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				771A75BC5A3D79EBD5786C57,
+				79A98F3BBD625AF2390320D2,
+				228F8A5BB7D99A7751210ADF,
+				5483EC4BA4BF59CBC582EE21,
+				8AE921DEB4082878212F6FE5,
+				39B3805B0232B5B749701E55,
+				A0BE52C2A3809B221B00360D,
+				5EA033ABE1B631D89E6CFCD5,
+				8AB5768856F41F59BE981A5F,
+				77CB3182B4BF422700E648D6,
+				F06BB786A7842F9B4B1ABE34,
+				553CDD2E7C34A814ED889232,
+				EB07CF5CD585313700DBC111,
+				4488AFC985D3517645A949B0,
+				C19344FD2366F6C88DB3E3A5,
+				D0BCAE1592E157696F010AEA,
+				9EB826FCFD8C18190F47FB15,
+				40F3C563DDB65A819BD525B4,
+				36566B2B8A383AF106F31925,
+				0DFFB6887717BDA81C54781B,
+				AC079CAC5F696AD43AAD2144,
+				57540C37DD72090DFA510C20,
+				6E7C498FADA143C4B8F44F6C,
+				7A3302CD9B4CE1A4032EABCC,
+				086556570AA8F899FE30E720,
+				80E2E9F0F92E93E9354F3638,
+				E792CBC35A229128080D769B,
+				B8990210D96894E91F5DDEEC,
+				8E2A2DF7C98F10C8FF2D3BC8,
+				2097341DDE327AB41E8B04AD,
+				13286E9DE0C1E3DA7F85A4AF,
+				81C3A835FDC99CA55A7C139E,
+				CFB896B664B86E210DFF52C9,
+				A3049E7C844589E594E94E4D,
+				684D8AC5C94DB5F81F15A205,
+				9D718BA16C7C400E896AFAAA,
+				7A3F12E78660FA0BD13A1732,
+				937D75C9202C71344017407B,
+				404E24109203F716C3EE1015,
+				A0772FF69504C54264955A41,
+				9FF57D1317FE4CAAF8ED8213,
+				3DEFE38FD08AB0006C35DD22,
+				6D8D36C00357108D1C5FB4B0,
+				2167D7F01DC166F3B14BF26D,
+				92678FA3FE5D0771F334FD31,
+				F08ECFB8EF0B3FFFE542CE09,
+				8E0799163DE0708A360B7D88,
+				535C151F64416E8075A9DCB3,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B147B9B2A65C99E4FB448BF4 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				845F8D0A6FC37DDF95C5BD2D,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1A2ED0A61FB3252A7752DA5A = {
+			isa = PBXTargetDependency;
+			target = B40D658C62A7D659C9CC52AB;
+		};
+		1B8551F38F310BDDC694051F = {
+			isa = PBXTargetDependency;
+			target = B40D658C62A7D659C9CC52AB;
+		};
+		2E522B30869BBF46ECEF7DD9 = {
+			isa = PBXTargetDependency;
+			target = 5BE8576F3F53B029999C0DAF;
+		};
+		58F88D14C94183D45627CDA4 = {
+			isa = PBXTargetDependency;
+			target = EB3B6F1B71637F9421004674;
+		};
+		9B0D7CBD3954A4D709053770 = {
+			isa = PBXTargetDependency;
+			target = EB3B6F1B71637F9421004674;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0C3448D1CB4603786672DA29 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		286D5C6307A6C966067CE5F1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_LINK_OBJC_RUNTIME = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(PROJECT_DIR)/build/$(CONFIGURATION)";
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = NO;
+				EXCLUDED_ARCHS = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"_NDEBUG=1",
+					"NDEBUG=1",
+					"JUCE_PROJUCER_VERSION=0x90007",
+					"JUCE_MODULE_AVAILABLE_juce_audio_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_devices=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_formats=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_utils=1",
+					"JUCE_MODULE_AVAILABLE_juce_core=1",
+					"JUCE_MODULE_AVAILABLE_juce_data_structures=1",
+					"JUCE_MODULE_AVAILABLE_juce_events=1",
+					"JUCE_MODULE_AVAILABLE_juce_graphics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_extra=1",
+					"JUCE_WEBVIEW_INTEROP_LIBRARY_VERSION=\\\"1.0.0\\\"",
+					"JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1",
+					"JUCE_VST3_CAN_REPLACE_VST2=0",
+					"JUCE_STRICT_REFCOUNTEDPOINTER=1",
+					"JucePlugin_Build_VST=0",
+					"JucePlugin_Build_VST3=0",
+					"JucePlugin_Build_AU=0",
+					"JucePlugin_Build_AUv3=0",
+					"JucePlugin_Build_AAX=0",
+					"JucePlugin_Build_Standalone=0",
+					"JucePlugin_Build_Unity=0",
+					"JucePlugin_Build_LV2=0",
+					"JucePlugin_Enable_IAA=0",
+					"JucePlugin_Enable_ARA=0",
+					"JucePlugin_Name=\\\"GainLab\\\"",
+					"JucePlugin_Desc=\\\"GainLab\\\"",
+					"JucePlugin_Manufacturer=\\\"shrederxz000\\\"",
+					"JucePlugin_ManufacturerWebsite=\\\"www.shrederxz000.com\\\"",
+					"JucePlugin_ManufacturerEmail=\\\"\\\"",
+					"JucePlugin_ManufacturerCode=0x5368787a",
+					"JucePlugin_PluginCode=0x474c6162",
+					"JucePlugin_IsSynth=0",
+					"JucePlugin_WantsMidiInput=0",
+					"JucePlugin_ProducesMidiOutput=0",
+					"JucePlugin_IsMidiEffect=0",
+					"JucePlugin_EditorRequiresKeyboardFocus=0",
+					"JucePlugin_Version=1.0.0",
+					"JucePlugin_VersionCode=0x10000",
+					"JucePlugin_VersionString=\\\"1.0.0\\\"",
+					"JucePlugin_VSTUniqueID=JucePlugin_PluginCode",
+					"JucePlugin_VSTCategory=kPlugCategEffect",
+					"JucePlugin_LV2PluginClass=Plugin",
+					"JucePlugin_Vst3Category=\\\"Fx|Dynamics\\\"",
+					"JucePlugin_AUMainType=\\'aufx\\'",
+					"JucePlugin_AUSubType=JucePlugin_PluginCode",
+					"JucePlugin_AUExportPrefix=GainLabAU",
+					"JucePlugin_AUExportPrefixQuoted=\\\"GainLabAU\\\"",
+					"JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_CFBundleIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_AAXProductId=JucePlugin_PluginCode",
+					"JucePlugin_AAXCategory=2",
+					"JucePlugin_AAXDisableBypass=0",
+					"JucePlugin_AAXDisableMultiMono=0",
+					"JucePlugin_IAAType=0x61757278",
+					"JucePlugin_IAASubType=JucePlugin_PluginCode",
+					"JucePlugin_IAAName=\\\"shrederxz000:\\ GainLab\\\"",
+					"JucePlugin_VSTNumMidiInputs=16",
+					"JucePlugin_VSTNumMidiOutputs=16",
+					"JucePlugin_ARAContentTypes=0",
+					"JucePlugin_ARATransformationFlags=0",
+					"JucePlugin_ARAFactoryID=\\\"com.shrederxz000.GainLab.factory\\\"",
+					"JucePlugin_ARADocumentArchiveID=\\\"com.shrederxz000.GainLab.aradocumentarchive.1.0.0\\\"",
+					"JucePlugin_ARACompatibleArchiveIDs=\\\"\\\"",
+					"JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone",
+					"JUCER_XCODE_MAC_F6D2F4CF=1",
+					"JUCE_APP_VERSION=1.0.0",
+					"JUCE_APP_VERSION_HEX=0x10000",
+				);
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				HEADER_SEARCH_PATHS = (
+					"$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK",
+					"$(SRCROOT)/../../JuceLibraryCode",
+					"$(HOME)/JUCE/modules",
+					"$(HOME)/JUCE/modules/juce_audio_plugin_client/AU",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = Info-VST3_Manifest_Helper.plist;
+				INFOPLIST_PREPROCESS = NO;
+				LLVM_LTO = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_HEADER_SEARCH_PATHS = "$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK $(SRCROOT)/../../JuceLibraryCode $(HOME)/JUCE/modules $(HOME)/JUCE/modules/juce_audio_plugin_client/AU";
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CODE_SIGN_FLAGS = "";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.shrederxz000.GainLab;
+				PRODUCT_NAME = "juce_vst3_helper";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				USE_HEADERMAP = NO;
+				VALID_ARCHS = "i386 x86_64 arm64 arm64e";
+			};
+			name = Release;
+		};
+		341BA473DCC4B588B3DA4359 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		4EF3553898F3C1CC21DBBB64 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_LINK_OBJC_RUNTIME = NO;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(PROJECT_DIR)/build/$(CONFIGURATION)";
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = NO;
+				EXCLUDED_ARCHS = "";
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"_DEBUG=1",
+					"DEBUG=1",
+					"JUCE_PROJUCER_VERSION=0x90007",
+					"JUCE_MODULE_AVAILABLE_juce_audio_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_devices=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_formats=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_utils=1",
+					"JUCE_MODULE_AVAILABLE_juce_core=1",
+					"JUCE_MODULE_AVAILABLE_juce_data_structures=1",
+					"JUCE_MODULE_AVAILABLE_juce_events=1",
+					"JUCE_MODULE_AVAILABLE_juce_graphics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_extra=1",
+					"JUCE_WEBVIEW_INTEROP_LIBRARY_VERSION=\\\"1.0.0\\\"",
+					"JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1",
+					"JUCE_VST3_CAN_REPLACE_VST2=0",
+					"JUCE_STRICT_REFCOUNTEDPOINTER=1",
+					"JucePlugin_Build_VST=0",
+					"JucePlugin_Build_VST3=0",
+					"JucePlugin_Build_AU=0",
+					"JucePlugin_Build_AUv3=0",
+					"JucePlugin_Build_AAX=0",
+					"JucePlugin_Build_Standalone=0",
+					"JucePlugin_Build_Unity=0",
+					"JucePlugin_Build_LV2=0",
+					"JucePlugin_Enable_IAA=0",
+					"JucePlugin_Enable_ARA=0",
+					"JucePlugin_Name=\\\"GainLab\\\"",
+					"JucePlugin_Desc=\\\"GainLab\\\"",
+					"JucePlugin_Manufacturer=\\\"shrederxz000\\\"",
+					"JucePlugin_ManufacturerWebsite=\\\"www.shrederxz000.com\\\"",
+					"JucePlugin_ManufacturerEmail=\\\"\\\"",
+					"JucePlugin_ManufacturerCode=0x5368787a",
+					"JucePlugin_PluginCode=0x474c6162",
+					"JucePlugin_IsSynth=0",
+					"JucePlugin_WantsMidiInput=0",
+					"JucePlugin_ProducesMidiOutput=0",
+					"JucePlugin_IsMidiEffect=0",
+					"JucePlugin_EditorRequiresKeyboardFocus=0",
+					"JucePlugin_Version=1.0.0",
+					"JucePlugin_VersionCode=0x10000",
+					"JucePlugin_VersionString=\\\"1.0.0\\\"",
+					"JucePlugin_VSTUniqueID=JucePlugin_PluginCode",
+					"JucePlugin_VSTCategory=kPlugCategEffect",
+					"JucePlugin_LV2PluginClass=Plugin",
+					"JucePlugin_Vst3Category=\\\"Fx|Dynamics\\\"",
+					"JucePlugin_AUMainType=\\'aufx\\'",
+					"JucePlugin_AUSubType=JucePlugin_PluginCode",
+					"JucePlugin_AUExportPrefix=GainLabAU",
+					"JucePlugin_AUExportPrefixQuoted=\\\"GainLabAU\\\"",
+					"JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_CFBundleIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_AAXProductId=JucePlugin_PluginCode",
+					"JucePlugin_AAXCategory=2",
+					"JucePlugin_AAXDisableBypass=0",
+					"JucePlugin_AAXDisableMultiMono=0",
+					"JucePlugin_IAAType=0x61757278",
+					"JucePlugin_IAASubType=JucePlugin_PluginCode",
+					"JucePlugin_IAAName=\\\"shrederxz000:\\ GainLab\\\"",
+					"JucePlugin_VSTNumMidiInputs=16",
+					"JucePlugin_VSTNumMidiOutputs=16",
+					"JucePlugin_ARAContentTypes=0",
+					"JucePlugin_ARATransformationFlags=0",
+					"JucePlugin_ARAFactoryID=\\\"com.shrederxz000.GainLab.factory\\\"",
+					"JucePlugin_ARADocumentArchiveID=\\\"com.shrederxz000.GainLab.aradocumentarchive.1.0.0\\\"",
+					"JucePlugin_ARACompatibleArchiveIDs=\\\"\\\"",
+					"JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone",
+					"JUCER_XCODE_MAC_F6D2F4CF=1",
+					"JUCE_APP_VERSION=1.0.0",
+					"JUCE_APP_VERSION_HEX=0x10000",
+				);
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				HEADER_SEARCH_PATHS = (
+					"$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK",
+					"$(SRCROOT)/../../JuceLibraryCode",
+					"$(HOME)/JUCE/modules",
+					"$(HOME)/JUCE/modules/juce_audio_plugin_client/AU",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = Info-VST3_Manifest_Helper.plist;
+				INFOPLIST_PREPROCESS = NO;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_HEADER_SEARCH_PATHS = "$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK $(SRCROOT)/../../JuceLibraryCode $(HOME)/JUCE/modules $(HOME)/JUCE/modules/juce_audio_plugin_client/AU";
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CODE_SIGN_FLAGS = "";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.shrederxz000.GainLab;
+				PRODUCT_NAME = "juce_vst3_helper";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				USE_HEADERMAP = NO;
+				VALID_ARCHS = "i386 x86_64 arm64 arm64e";
+			};
+			name = Debug;
+		};
+		516FE65AAF4016ECE47DA784 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_LINK_OBJC_RUNTIME = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(PROJECT_DIR)/build/$(CONFIGURATION)";
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = NO;
+				EXCLUDED_ARCHS = "";
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"_DEBUG=1",
+					"DEBUG=1",
+					"JUCE_PROJUCER_VERSION=0x90007",
+					"JUCE_MODULE_AVAILABLE_juce_audio_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_devices=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_formats=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_utils=1",
+					"JUCE_MODULE_AVAILABLE_juce_core=1",
+					"JUCE_MODULE_AVAILABLE_juce_data_structures=1",
+					"JUCE_MODULE_AVAILABLE_juce_events=1",
+					"JUCE_MODULE_AVAILABLE_juce_graphics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_extra=1",
+					"JUCE_WEBVIEW_INTEROP_LIBRARY_VERSION=\\\"1.0.0\\\"",
+					"JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1",
+					"JUCE_VST3_CAN_REPLACE_VST2=0",
+					"JUCE_STRICT_REFCOUNTEDPOINTER=1",
+					"JucePlugin_Build_VST=0",
+					"JucePlugin_Build_VST3=1",
+					"JucePlugin_Build_AU=0",
+					"JucePlugin_Build_AUv3=0",
+					"JucePlugin_Build_AAX=0",
+					"JucePlugin_Build_Standalone=0",
+					"JucePlugin_Build_Unity=0",
+					"JucePlugin_Build_LV2=0",
+					"JucePlugin_Enable_IAA=0",
+					"JucePlugin_Enable_ARA=0",
+					"JucePlugin_Name=\\\"GainLab\\\"",
+					"JucePlugin_Desc=\\\"GainLab\\\"",
+					"JucePlugin_Manufacturer=\\\"shrederxz000\\\"",
+					"JucePlugin_ManufacturerWebsite=\\\"www.shrederxz000.com\\\"",
+					"JucePlugin_ManufacturerEmail=\\\"\\\"",
+					"JucePlugin_ManufacturerCode=0x5368787a",
+					"JucePlugin_PluginCode=0x474c6162",
+					"JucePlugin_IsSynth=0",
+					"JucePlugin_WantsMidiInput=0",
+					"JucePlugin_ProducesMidiOutput=0",
+					"JucePlugin_IsMidiEffect=0",
+					"JucePlugin_EditorRequiresKeyboardFocus=0",
+					"JucePlugin_Version=1.0.0",
+					"JucePlugin_VersionCode=0x10000",
+					"JucePlugin_VersionString=\\\"1.0.0\\\"",
+					"JucePlugin_VSTUniqueID=JucePlugin_PluginCode",
+					"JucePlugin_VSTCategory=kPlugCategEffect",
+					"JucePlugin_LV2PluginClass=Plugin",
+					"JucePlugin_Vst3Category=\\\"Fx|Dynamics\\\"",
+					"JucePlugin_AUMainType=\\'aufx\\'",
+					"JucePlugin_AUSubType=JucePlugin_PluginCode",
+					"JucePlugin_AUExportPrefix=GainLabAU",
+					"JucePlugin_AUExportPrefixQuoted=\\\"GainLabAU\\\"",
+					"JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_CFBundleIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_AAXProductId=JucePlugin_PluginCode",
+					"JucePlugin_AAXCategory=2",
+					"JucePlugin_AAXDisableBypass=0",
+					"JucePlugin_AAXDisableMultiMono=0",
+					"JucePlugin_IAAType=0x61757278",
+					"JucePlugin_IAASubType=JucePlugin_PluginCode",
+					"JucePlugin_IAAName=\\\"shrederxz000:\\ GainLab\\\"",
+					"JucePlugin_VSTNumMidiInputs=16",
+					"JucePlugin_VSTNumMidiOutputs=16",
+					"JucePlugin_ARAContentTypes=0",
+					"JucePlugin_ARATransformationFlags=0",
+					"JucePlugin_ARAFactoryID=\\\"com.shrederxz000.GainLab.factory\\\"",
+					"JucePlugin_ARADocumentArchiveID=\\\"com.shrederxz000.GainLab.aradocumentarchive.1.0.0\\\"",
+					"JucePlugin_ARACompatibleArchiveIDs=\\\"\\\"",
+					"JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone",
+					"JUCER_XCODE_MAC_F6D2F4CF=1",
+					"JUCE_APP_VERSION=1.0.0",
+					"JUCE_APP_VERSION_HEX=0x10000",
+				);
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GENERATE_PKGINFO_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK",
+					"$(SRCROOT)/../../JuceLibraryCode",
+					"$(HOME)/JUCE/modules",
+					"$(HOME)/JUCE/modules/juce_audio_plugin_client/AU",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = Info-VST3.plist;
+				INFOPLIST_PREPROCESS = NO;
+				INSTALL_PATH = "$(HOME)/Library/Audio/Plug-Ins/VST3";
+				LIBRARY_STYLE = Bundle;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_HEADER_SEARCH_PATHS = "$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK $(SRCROOT)/../../JuceLibraryCode $(HOME)/JUCE/modules $(HOME)/JUCE/modules/juce_audio_plugin_client/AU";
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited) -bundle -lGainLab";
+				PRODUCT_BUNDLE_IDENTIFIER = com.shrederxz000.GainLab;
+				PRODUCT_NAME = "GainLab";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				USE_HEADERMAP = NO;
+				VALID_ARCHS = "i386 x86_64 arm64 arm64e";
+				WRAPPER_EXTENSION = vst3;
+			};
+			name = Debug;
+		};
+		803C422B97C558F47FC3E21D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_LINK_OBJC_RUNTIME = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(PROJECT_DIR)/build/$(CONFIGURATION)";
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = NO;
+				EXCLUDED_ARCHS = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"_NDEBUG=1",
+					"NDEBUG=1",
+					"JUCE_PROJUCER_VERSION=0x90007",
+					"JUCE_MODULE_AVAILABLE_juce_audio_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_devices=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_formats=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_utils=1",
+					"JUCE_MODULE_AVAILABLE_juce_core=1",
+					"JUCE_MODULE_AVAILABLE_juce_data_structures=1",
+					"JUCE_MODULE_AVAILABLE_juce_events=1",
+					"JUCE_MODULE_AVAILABLE_juce_graphics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_extra=1",
+					"JUCE_WEBVIEW_INTEROP_LIBRARY_VERSION=\\\"1.0.0\\\"",
+					"JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1",
+					"JUCE_VST3_CAN_REPLACE_VST2=0",
+					"JUCE_STRICT_REFCOUNTEDPOINTER=1",
+					"JucePlugin_Build_VST=0",
+					"JucePlugin_Build_VST3=1",
+					"JucePlugin_Build_AU=0",
+					"JucePlugin_Build_AUv3=0",
+					"JucePlugin_Build_AAX=0",
+					"JucePlugin_Build_Standalone=0",
+					"JucePlugin_Build_Unity=0",
+					"JucePlugin_Build_LV2=0",
+					"JucePlugin_Enable_IAA=0",
+					"JucePlugin_Enable_ARA=0",
+					"JucePlugin_Name=\\\"GainLab\\\"",
+					"JucePlugin_Desc=\\\"GainLab\\\"",
+					"JucePlugin_Manufacturer=\\\"shrederxz000\\\"",
+					"JucePlugin_ManufacturerWebsite=\\\"www.shrederxz000.com\\\"",
+					"JucePlugin_ManufacturerEmail=\\\"\\\"",
+					"JucePlugin_ManufacturerCode=0x5368787a",
+					"JucePlugin_PluginCode=0x474c6162",
+					"JucePlugin_IsSynth=0",
+					"JucePlugin_WantsMidiInput=0",
+					"JucePlugin_ProducesMidiOutput=0",
+					"JucePlugin_IsMidiEffect=0",
+					"JucePlugin_EditorRequiresKeyboardFocus=0",
+					"JucePlugin_Version=1.0.0",
+					"JucePlugin_VersionCode=0x10000",
+					"JucePlugin_VersionString=\\\"1.0.0\\\"",
+					"JucePlugin_VSTUniqueID=JucePlugin_PluginCode",
+					"JucePlugin_VSTCategory=kPlugCategEffect",
+					"JucePlugin_LV2PluginClass=Plugin",
+					"JucePlugin_Vst3Category=\\\"Fx|Dynamics\\\"",
+					"JucePlugin_AUMainType=\\'aufx\\'",
+					"JucePlugin_AUSubType=JucePlugin_PluginCode",
+					"JucePlugin_AUExportPrefix=GainLabAU",
+					"JucePlugin_AUExportPrefixQuoted=\\\"GainLabAU\\\"",
+					"JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_CFBundleIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_AAXProductId=JucePlugin_PluginCode",
+					"JucePlugin_AAXCategory=2",
+					"JucePlugin_AAXDisableBypass=0",
+					"JucePlugin_AAXDisableMultiMono=0",
+					"JucePlugin_IAAType=0x61757278",
+					"JucePlugin_IAASubType=JucePlugin_PluginCode",
+					"JucePlugin_IAAName=\\\"shrederxz000:\\ GainLab\\\"",
+					"JucePlugin_VSTNumMidiInputs=16",
+					"JucePlugin_VSTNumMidiOutputs=16",
+					"JucePlugin_ARAContentTypes=0",
+					"JucePlugin_ARATransformationFlags=0",
+					"JucePlugin_ARAFactoryID=\\\"com.shrederxz000.GainLab.factory\\\"",
+					"JucePlugin_ARADocumentArchiveID=\\\"com.shrederxz000.GainLab.aradocumentarchive.1.0.0\\\"",
+					"JucePlugin_ARACompatibleArchiveIDs=\\\"\\\"",
+					"JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone",
+					"JUCER_XCODE_MAC_F6D2F4CF=1",
+					"JUCE_APP_VERSION=1.0.0",
+					"JUCE_APP_VERSION_HEX=0x10000",
+				);
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				GENERATE_PKGINFO_FILE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK",
+					"$(SRCROOT)/../../JuceLibraryCode",
+					"$(HOME)/JUCE/modules",
+					"$(HOME)/JUCE/modules/juce_audio_plugin_client/AU",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = Info-VST3.plist;
+				INFOPLIST_PREPROCESS = NO;
+				INSTALL_PATH = "$(HOME)/Library/Audio/Plug-Ins/VST3";
+				LIBRARY_STYLE = Bundle;
+				LLVM_LTO = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_HEADER_SEARCH_PATHS = "$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK $(SRCROOT)/../../JuceLibraryCode $(HOME)/JUCE/modules $(HOME)/JUCE/modules/juce_audio_plugin_client/AU";
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited) -bundle -lGainLab";
+				PRODUCT_BUNDLE_IDENTIFIER = com.shrederxz000.GainLab;
+				PRODUCT_NAME = "GainLab";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				USE_HEADERMAP = NO;
+				VALID_ARCHS = "i386 x86_64 arm64 arm64e";
+				WRAPPER_EXTENSION = vst3;
+			};
+			name = Release;
+		};
+		887F5FD570CF570DDB568A88 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_LINK_OBJC_RUNTIME = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(PROJECT_DIR)/build/$(CONFIGURATION)";
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = NO;
+				EXCLUDED_ARCHS = "";
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"_DEBUG=1",
+					"DEBUG=1",
+					"JUCE_PROJUCER_VERSION=0x90007",
+					"JUCE_MODULE_AVAILABLE_juce_audio_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_devices=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_formats=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_utils=1",
+					"JUCE_MODULE_AVAILABLE_juce_core=1",
+					"JUCE_MODULE_AVAILABLE_juce_data_structures=1",
+					"JUCE_MODULE_AVAILABLE_juce_events=1",
+					"JUCE_MODULE_AVAILABLE_juce_graphics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_extra=1",
+					"JUCE_WEBVIEW_INTEROP_LIBRARY_VERSION=\\\"1.0.0\\\"",
+					"JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1",
+					"JUCE_VST3_CAN_REPLACE_VST2=0",
+					"JUCE_STRICT_REFCOUNTEDPOINTER=1",
+					"JucePlugin_Build_VST=0",
+					"JucePlugin_Build_VST3=1",
+					"JucePlugin_Build_AU=0",
+					"JucePlugin_Build_AUv3=0",
+					"JucePlugin_Build_AAX=0",
+					"JucePlugin_Build_Standalone=0",
+					"JucePlugin_Build_Unity=0",
+					"JucePlugin_Build_LV2=0",
+					"JucePlugin_Enable_IAA=0",
+					"JucePlugin_Enable_ARA=0",
+					"JucePlugin_Name=\\\"GainLab\\\"",
+					"JucePlugin_Desc=\\\"GainLab\\\"",
+					"JucePlugin_Manufacturer=\\\"shrederxz000\\\"",
+					"JucePlugin_ManufacturerWebsite=\\\"www.shrederxz000.com\\\"",
+					"JucePlugin_ManufacturerEmail=\\\"\\\"",
+					"JucePlugin_ManufacturerCode=0x5368787a",
+					"JucePlugin_PluginCode=0x474c6162",
+					"JucePlugin_IsSynth=0",
+					"JucePlugin_WantsMidiInput=0",
+					"JucePlugin_ProducesMidiOutput=0",
+					"JucePlugin_IsMidiEffect=0",
+					"JucePlugin_EditorRequiresKeyboardFocus=0",
+					"JucePlugin_Version=1.0.0",
+					"JucePlugin_VersionCode=0x10000",
+					"JucePlugin_VersionString=\\\"1.0.0\\\"",
+					"JucePlugin_VSTUniqueID=JucePlugin_PluginCode",
+					"JucePlugin_VSTCategory=kPlugCategEffect",
+					"JucePlugin_LV2PluginClass=Plugin",
+					"JucePlugin_Vst3Category=\\\"Fx|Dynamics\\\"",
+					"JucePlugin_AUMainType=\\'aufx\\'",
+					"JucePlugin_AUSubType=JucePlugin_PluginCode",
+					"JucePlugin_AUExportPrefix=GainLabAU",
+					"JucePlugin_AUExportPrefixQuoted=\\\"GainLabAU\\\"",
+					"JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_CFBundleIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_AAXProductId=JucePlugin_PluginCode",
+					"JucePlugin_AAXCategory=2",
+					"JucePlugin_AAXDisableBypass=0",
+					"JucePlugin_AAXDisableMultiMono=0",
+					"JucePlugin_IAAType=0x61757278",
+					"JucePlugin_IAASubType=JucePlugin_PluginCode",
+					"JucePlugin_IAAName=\\\"shrederxz000:\\ GainLab\\\"",
+					"JucePlugin_VSTNumMidiInputs=16",
+					"JucePlugin_VSTNumMidiOutputs=16",
+					"JucePlugin_ARAContentTypes=0",
+					"JucePlugin_ARATransformationFlags=0",
+					"JucePlugin_ARAFactoryID=\\\"com.shrederxz000.GainLab.factory\\\"",
+					"JucePlugin_ARADocumentArchiveID=\\\"com.shrederxz000.GainLab.aradocumentarchive.1.0.0\\\"",
+					"JucePlugin_ARACompatibleArchiveIDs=\\\"\\\"",
+					"JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone",
+					"JUCER_XCODE_MAC_F6D2F4CF=1",
+					"JUCE_APP_VERSION=1.0.0",
+					"JUCE_APP_VERSION_HEX=0x10000",
+					"JUCE_SHARED_CODE=1",
+				);
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				HEADER_SEARCH_PATHS = (
+					"$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK",
+					"$(SRCROOT)/../../JuceLibraryCode",
+					"$(HOME)/JUCE/modules",
+					"$(HOME)/JUCE/modules/juce_audio_plugin_client/AU",
+					"$(inherited)",
+				);
+				INSTALL_PATH = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_HEADER_SEARCH_PATHS = "$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK $(SRCROOT)/../../JuceLibraryCode $(HOME)/JUCE/modules $(HOME)/JUCE/modules/juce_audio_plugin_client/AU";
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.shrederxz000.GainLab;
+				PRODUCT_NAME = "GainLab";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				USE_HEADERMAP = NO;
+				VALID_ARCHS = "i386 x86_64 arm64 arm64e";
+			};
+			name = Debug;
+		};
+		E93AB4BE0886274556DAF551 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_LINK_OBJC_RUNTIME = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "$(PROJECT_DIR)/build/$(CONFIGURATION)";
+				DEAD_CODE_STRIPPING = YES;
+				DEPLOYMENT_POSTPROCESSING = NO;
+				EXCLUDED_ARCHS = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"_NDEBUG=1",
+					"NDEBUG=1",
+					"JUCE_PROJUCER_VERSION=0x90007",
+					"JUCE_MODULE_AVAILABLE_juce_audio_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_devices=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_formats=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_plugin_client=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_processors_headless=1",
+					"JUCE_MODULE_AVAILABLE_juce_audio_utils=1",
+					"JUCE_MODULE_AVAILABLE_juce_core=1",
+					"JUCE_MODULE_AVAILABLE_juce_data_structures=1",
+					"JUCE_MODULE_AVAILABLE_juce_events=1",
+					"JUCE_MODULE_AVAILABLE_juce_graphics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_basics=1",
+					"JUCE_MODULE_AVAILABLE_juce_gui_extra=1",
+					"JUCE_WEBVIEW_INTEROP_LIBRARY_VERSION=\\\"1.0.0\\\"",
+					"JUCE_GLOBAL_MODULE_SETTINGS_INCLUDED=1",
+					"JUCE_VST3_CAN_REPLACE_VST2=0",
+					"JUCE_STRICT_REFCOUNTEDPOINTER=1",
+					"JucePlugin_Build_VST=0",
+					"JucePlugin_Build_VST3=1",
+					"JucePlugin_Build_AU=0",
+					"JucePlugin_Build_AUv3=0",
+					"JucePlugin_Build_AAX=0",
+					"JucePlugin_Build_Standalone=0",
+					"JucePlugin_Build_Unity=0",
+					"JucePlugin_Build_LV2=0",
+					"JucePlugin_Enable_IAA=0",
+					"JucePlugin_Enable_ARA=0",
+					"JucePlugin_Name=\\\"GainLab\\\"",
+					"JucePlugin_Desc=\\\"GainLab\\\"",
+					"JucePlugin_Manufacturer=\\\"shrederxz000\\\"",
+					"JucePlugin_ManufacturerWebsite=\\\"www.shrederxz000.com\\\"",
+					"JucePlugin_ManufacturerEmail=\\\"\\\"",
+					"JucePlugin_ManufacturerCode=0x5368787a",
+					"JucePlugin_PluginCode=0x474c6162",
+					"JucePlugin_IsSynth=0",
+					"JucePlugin_WantsMidiInput=0",
+					"JucePlugin_ProducesMidiOutput=0",
+					"JucePlugin_IsMidiEffect=0",
+					"JucePlugin_EditorRequiresKeyboardFocus=0",
+					"JucePlugin_Version=1.0.0",
+					"JucePlugin_VersionCode=0x10000",
+					"JucePlugin_VersionString=\\\"1.0.0\\\"",
+					"JucePlugin_VSTUniqueID=JucePlugin_PluginCode",
+					"JucePlugin_VSTCategory=kPlugCategEffect",
+					"JucePlugin_LV2PluginClass=Plugin",
+					"JucePlugin_Vst3Category=\\\"Fx|Dynamics\\\"",
+					"JucePlugin_AUMainType=\\'aufx\\'",
+					"JucePlugin_AUSubType=JucePlugin_PluginCode",
+					"JucePlugin_AUExportPrefix=GainLabAU",
+					"JucePlugin_AUExportPrefixQuoted=\\\"GainLabAU\\\"",
+					"JucePlugin_AUManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_CFBundleIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXIdentifier=com.shrederxz000.GainLab",
+					"JucePlugin_AAXManufacturerCode=JucePlugin_ManufacturerCode",
+					"JucePlugin_AAXProductId=JucePlugin_PluginCode",
+					"JucePlugin_AAXCategory=2",
+					"JucePlugin_AAXDisableBypass=0",
+					"JucePlugin_AAXDisableMultiMono=0",
+					"JucePlugin_IAAType=0x61757278",
+					"JucePlugin_IAASubType=JucePlugin_PluginCode",
+					"JucePlugin_IAAName=\\\"shrederxz000:\\ GainLab\\\"",
+					"JucePlugin_VSTNumMidiInputs=16",
+					"JucePlugin_VSTNumMidiOutputs=16",
+					"JucePlugin_ARAContentTypes=0",
+					"JucePlugin_ARATransformationFlags=0",
+					"JucePlugin_ARAFactoryID=\\\"com.shrederxz000.GainLab.factory\\\"",
+					"JucePlugin_ARADocumentArchiveID=\\\"com.shrederxz000.GainLab.aradocumentarchive.1.0.0\\\"",
+					"JucePlugin_ARACompatibleArchiveIDs=\\\"\\\"",
+					"JUCE_STANDALONE_APPLICATION=JucePlugin_Build_Standalone",
+					"JUCER_XCODE_MAC_F6D2F4CF=1",
+					"JUCE_APP_VERSION=1.0.0",
+					"JUCE_APP_VERSION_HEX=0x10000",
+					"JUCE_SHARED_CODE=1",
+				);
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				HEADER_SEARCH_PATHS = (
+					"$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK",
+					"$(SRCROOT)/../../JuceLibraryCode",
+					"$(HOME)/JUCE/modules",
+					"$(HOME)/JUCE/modules/juce_audio_plugin_client/AU",
+					"$(inherited)",
+				);
+				INSTALL_PATH = "@executable_path/../Frameworks";
+				LLVM_LTO = YES;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				MTL_HEADER_SEARCH_PATHS = "$(HOME)/JUCE/modules/juce_audio_processors_headless/format_types/VST3_SDK $(SRCROOT)/../../JuceLibraryCode $(HOME)/JUCE/modules $(HOME)/JUCE/modules/juce_audio_plugin_client/AU";
+				OTHER_CFLAGS = "$(inherited)";
+				OTHER_CPLUSPLUSFLAGS = "$(inherited)";
+				OTHER_LDFLAGS = "$(inherited)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.shrederxz000.GainLab;
+				PRODUCT_NAME = "GainLab";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				USE_HEADERMAP = NO;
+				VALID_ARCHS = "i386 x86_64 arm64 arm64e";
+			};
+			name = Release;
+		};
+		F53E93A638212630DD1A6A55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = c11;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_MISSING_PARENTHESES = YES;
+				GCC_WARN_NON_VIRTUAL_DESTRUCTOR = YES;
+				GCC_WARN_TYPECHECK_CALLS_TO_PRINTF = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				OTHER_CODE_SIGN_FLAGS = "--dryrun";
+				PRODUCT_NAME = "GainLab";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				WARNING_CFLAGS = "-Wreorder";
+				ZERO_LINK = NO;
+			};
+			name = Release;
+		};
+		F982F90ADF345C6A682AD83A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = c11;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = YES;
+				GCC_MODEL_TUNING = G5;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_CHECK_SWITCH_STATEMENTS = YES;
+				GCC_WARN_MISSING_PARENTHESES = YES;
+				GCC_WARN_NON_VIRTUAL_DESTRUCTOR = YES;
+				GCC_WARN_TYPECHECK_CALLS_TO_PRINTF = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CODE_SIGN_FLAGS = "--dryrun";
+				PRODUCT_NAME = "GainLab";
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				WARNING_CFLAGS = "-Wreorder";
+				ZERO_LINK = NO;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0AE84AC44D02AD94A397AB74 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				516FE65AAF4016ECE47DA784,
+				803C422B97C558F47FC3E21D,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		1B9F8290C2CFE9D0248EE52C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				887F5FD570CF570DDB568A88,
+				E93AB4BE0886274556DAF551,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3360820436A0E7BEF2819220 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4EF3553898F3C1CC21DBBB64,
+				286D5C6307A6C966067CE5F1,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		353C7A1B23877CAA455636E5 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C3448D1CB4603786672DA29,
+				341BA473DCC4B588B3DA4359,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9AC37E7C0E3B6D77D35B6EA1 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F53E93A638212630DD1A6A55,
+				F982F90ADF345C6A682AD83A,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C2815C81053B0333A0B0A741 /* Project object */;
+}

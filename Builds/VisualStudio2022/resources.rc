@@ -16,7 +16,7 @@ BEGIN
   BEGIN
     BLOCK "040904E4"
     BEGIN
-      VALUE "CompanyName",  "ShrederXZ000\0"
+      VALUE "CompanyName",  "shrederxz000\0"
       VALUE "FileDescription",  "GainLab\0"
       VALUE "FileVersion",  "1.0.0\0"
       VALUE "ProductName",  "GainLab\0"
