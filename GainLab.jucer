@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <JUCERPROJECT id="OQrqkX" name="GainLab" projectType="audioplug" useAppConfig="0"
-              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" companyName="shrederxz000"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" companyName="ShrederXZ000"
               pluginFormats="buildStandalone,buildVST3" pluginName="GainLab"
-              pluginManufacturer="shrederxz000" pluginDesc="GainLab" pluginCode="Gn01"
-              pluginManufacturerCode="Lear" cppLanguageStandard="20">
+              pluginManufacturer="ShrederXZ000" pluginDesc="GainLab" pluginCode="GLab"
+              pluginManufacturerCode="ShXZ" cppLanguageStandard="20" version="1.0.0"
+              pluginAAXCategory="2" pluginAUMainType="'auou'" pluginVSTCategory="kPlugCategMastering">
   <MAINGROUP id="hl4vbE" name="GainLab">
     <GROUP id="{0484C700-BEC1-D89B-B129-DE330935FFA4}" name="DSP">
       <FILE id="I9iVdo" name="GainProcessor.cpp" compile="1" resource="0"
@@ -56,7 +57,7 @@
     <VS2022 targetFolder="Builds/VisualStudio2022">
       <CONFIGURATIONS>
         <CONFIGURATION isDebug="1" name="Debug" targetName="GainLab"/>
-        <CONFIGURATION isDebug="0" name="Release"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="GainLAb"/>
       </CONFIGURATIONS>
       <MODULEPATHS>
         <MODULEPATH id="juce_audio_basics" path="C:\JUCE\modules"/>

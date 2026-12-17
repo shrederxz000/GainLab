@@ -47,19 +47,19 @@
  #define JucePlugin_Desc                   "GainLab"
 #endif
 #ifndef  JucePlugin_Manufacturer
- #define JucePlugin_Manufacturer           "shrederxz000"
+ #define JucePlugin_Manufacturer           "ShrederXZ000"
 #endif
 #ifndef  JucePlugin_ManufacturerWebsite
- #define JucePlugin_ManufacturerWebsite    "www.shrederxz000.com"
+ #define JucePlugin_ManufacturerWebsite    "www.ShrederXZ000.com"
 #endif
 #ifndef  JucePlugin_ManufacturerEmail
  #define JucePlugin_ManufacturerEmail      ""
 #endif
 #ifndef  JucePlugin_ManufacturerCode
- #define JucePlugin_ManufacturerCode       0x4c656172
+ #define JucePlugin_ManufacturerCode       0x5368585a
 #endif
 #ifndef  JucePlugin_PluginCode
- #define JucePlugin_PluginCode             0x476e3031
+ #define JucePlugin_PluginCode             0x474c6162
 #endif
 #ifndef  JucePlugin_IsSynth
  #define JucePlugin_IsSynth                0
@@ -89,7 +89,7 @@
  #define JucePlugin_VSTUniqueID            JucePlugin_PluginCode
 #endif
 #ifndef  JucePlugin_VSTCategory
- #define JucePlugin_VSTCategory            kPlugCategEffect
+ #define JucePlugin_VSTCategory            kPlugCategMastering
 #endif
 #ifndef  JucePlugin_LV2PluginClass
  #define JucePlugin_LV2PluginClass         Plugin
@@ -98,7 +98,7 @@
  #define JucePlugin_Vst3Category           "Fx"
 #endif
 #ifndef  JucePlugin_AUMainType
- #define JucePlugin_AUMainType             'aufx'
+ #define JucePlugin_AUMainType             'auou'
 #endif
 #ifndef  JucePlugin_AUSubType
  #define JucePlugin_AUSubType              JucePlugin_PluginCode
@@ -113,10 +113,10 @@
  #define JucePlugin_AUManufacturerCode     JucePlugin_ManufacturerCode
 #endif
 #ifndef  JucePlugin_CFBundleIdentifier
- #define JucePlugin_CFBundleIdentifier     com.shrederxz000.GainLab
+ #define JucePlugin_CFBundleIdentifier     com.ShrederXZ000.GainLab
 #endif
 #ifndef  JucePlugin_AAXIdentifier
- #define JucePlugin_AAXIdentifier          com.shrederxz000.GainLab
+ #define JucePlugin_AAXIdentifier          com.ShrederXZ000.GainLab
 #endif
 #ifndef  JucePlugin_AAXManufacturerCode
  #define JucePlugin_AAXManufacturerCode    JucePlugin_ManufacturerCode
@@ -125,7 +125,7 @@
  #define JucePlugin_AAXProductId           JucePlugin_PluginCode
 #endif
 #ifndef  JucePlugin_AAXCategory
- #define JucePlugin_AAXCategory            0
+ #define JucePlugin_AAXCategory            2
 #endif
 #ifndef  JucePlugin_AAXDisableBypass
  #define JucePlugin_AAXDisableBypass       0
@@ -140,7 +140,7 @@
  #define JucePlugin_IAASubType             JucePlugin_PluginCode
 #endif
 #ifndef  JucePlugin_IAAName
- #define JucePlugin_IAAName                "shrederxz000: GainLab"
+ #define JucePlugin_IAAName                "ShrederXZ000: GainLab"
 #endif
 #ifndef  JucePlugin_VSTNumMidiInputs
  #define JucePlugin_VSTNumMidiInputs       16
@@ -155,10 +155,10 @@
  #define JucePlugin_ARATransformationFlags  0
 #endif
 #ifndef  JucePlugin_ARAFactoryID
- #define JucePlugin_ARAFactoryID           "com.shrederxz000.GainLab.factory"
+ #define JucePlugin_ARAFactoryID           "com.ShrederXZ000.GainLab.factory"
 #endif
 #ifndef  JucePlugin_ARADocumentArchiveID
- #define JucePlugin_ARADocumentArchiveID   "com.shrederxz000.GainLab.aradocumentarchive.1.0.0"
+ #define JucePlugin_ARADocumentArchiveID   "com.ShrederXZ000.GainLab.aradocumentarchive.1.0.0"
 #endif
 #ifndef  JucePlugin_ARACompatibleArchiveIDs
  #define JucePlugin_ARACompatibleArchiveIDs  ""
