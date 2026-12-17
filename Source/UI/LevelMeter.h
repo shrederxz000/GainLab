@@ -49,7 +49,7 @@ public:
     }
 
 private:
-    static constexpr int textUpdateTicks = 5; // число обновляется раз в 3 тика (30 Гц) = 10 раз в секунду
+    static constexpr int textUpdateTicks = 3; // число обновляется раз в 3 тика (30 Гц) = 10 раз в секунду
 
     struct Channel{
         float levelDb = floorDb;
@@ -57,19 +57,25 @@ private:
         int holdTicks = 0;
     };
 
-    // цвета по уровню: -24 dB и тише почти чёрный, -6 синий, -3 светлее, 0 dB и выше тёмно-красный
+    // цвета по уровню (палитра C): тихо тёмно-синий, на -3 голубой, на 0 почти белый, выше 0 красный
     static juce::ColourGradient makeGradient(){
-        const juce::Colour atMinus24 { 0xFF050914 };
-        const juce::Colour atMinus6  { 0xFF0740CF };
-        const juce::Colour atMinus3  { 0xFF3A6BE9 };
-        const juce::Colour atZero    { 0xFF750909 };
+        struct Stop { float db; juce::uint32 argb; };
+        static constexpr Stop stops[] = {
+            { -24.0f, 0xFF243B7A },
+            { -12.0f, 0xFF2F4FA8 },
+            {  -9.0f, 0xFF3A63C9 },
+            {  -6.0f, 0xFF3F86C4 },
+            {  -3.0f, 0xFF6BB4E3 },
+            {   0.0f, 0xFFDCEBF5 },
+        };
+        const juce::Colour red { 0xFFE03C3C };   // +1 dB и выше
 
-        const float yZero = dbToY(0.0f);
-        const float yLow = dbToY(-24.0f);
-        const float span = yLow - yZero;
-        juce::ColourGradient gradient(atZero, 0.0f, yZero, atMinus24, 0.0f, yLow, false);
-        gradient.addColour((dbToY(-3.0f) - yZero) / span, atMinus3);
-        gradient.addColour((dbToY(-6.0f) - yZero) / span, atMinus6);
+        const float yTop = dbToY(1.0f);
+        const float yLow = dbToY(stops[0].db);
+        const float span = yLow - yTop;
+        juce::ColourGradient gradient(red, 0.0f, yTop, juce::Colour(stops[0].argb), 0.0f, yLow, false);
+        for (const auto& stop : stops)
+            gradient.addColour((dbToY(stop.db) - yTop) / span, juce::Colour(stop.argb));
         return gradient;
     }
 
