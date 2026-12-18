@@ -1,17 +1,90 @@
-# GainLab VST Plugin
+# GainLab
 
-## Windows 10/11
+Простой VST3-плагин громкости с панорамой и стерео-индикаторами входа и выхода. Написан на [JUCE](https://juce.com). Интерфейс нарисован целиком кодом, без картинок-спрайтов.
 
-### Build command
+![GainLab в FL Studio](docs/screenshot.png)
 
----
+## Возможности
+
+- **Gain** от -60 до +24 dB. На минимуме громкость равна нулю (`-Inf`).
+- **Pan** от `L` до `R` через `C`. Это баланс: в центре сигнал не меняется, а при сдвиге в сторону затихает противоположный канал.
+- **Без щелчков при автоматизации:** громкость и панорама меняются плавно за 20 мс.
+- **Индикаторы Input и Output** в стерео (отдельные полосы L и R) с пиковым значением в dB под каждым. Цвет полосы зависит от уровня: от тёмно-синего до почти белого, выше 0 dB красный.
+- **Шкала уровней** между индикаторами и красное число, когда пик достиг 0 dB и выше.
+- **Дробные значения** с одним знаком после запятой (`-12.5`, `L30.5`).
+- Форматы: **VST3** и **Standalone**.
+
+## Управление
+
+| Действие | Результат |
+|---|---|
+| Тянуть фейдер вверх или вниз | Изменить значение (вверх у Gain больше, у Pan к `L`) |
+| Двойной клик по фейдеру | Вернуть значение по умолчанию (0 dB, `C`) |
+| Клик по числу под фейдером | Ввести точное значение с клавиатуры |
+
+Примеры ввода: Gain `-12.5`, `+6`, `-inf`; Pan `L30`, `R12.5`, `L`, `R`, `C`.
+
+## Параметры
+
+| ID | Название | Диапазон | Шаг | По умолчанию |
+|---|---|---|---|---|
+| `gain` | Gain | -60 ... +24 dB (минимум = `-Inf`) | 0.1 | 0 dB |
+| `pan` | Pan | -100 (L) ... +100 (R) | 0.1 | 0 (C) |
+
+## Сборка
+
+Нужно: Windows, Visual Studio 2022 (MSVC, C++20) и JUCE. Пути к модулям JUCE записаны в `GainLab.jucer` (по умолчанию `C:\JUCE\modules`).
+
+1. Откройте `GainLab.jucer` в Projucer.
+2. Проверьте, что файл `Source/Resources/UbuntuSans-Regular.ttf` добавлен в проект с включённым флажком **Resource**. Без этого не появится `BinaryData::UbuntuSansRegular_ttf`. Если шрифт встраивать не нужно, поставьте `GAINLAB_USE_EMBEDDED_FONT 0` в `Source/UI/Theme.h`.
+3. Сохраните проект (Save Project), чтобы пересоздать `JuceLibraryCode` и `Builds`.
+4. Соберите в Visual Studio (`Builds/VisualStudio2022/GainLab.sln`) или из терминала:
+
+```powershell
+msbuild GainLab.sln /m /p:Configuration=Release /p:Platform=x64
+```
+
+Готовые файлы появятся в `Builds/VisualStudio2022/x64/Release/` (папки `VST3` и `Standalone Plugin`). Содержимое `Builds` и `JuceLibraryCode` создаётся Projucer при каждом сохранении проекта, поэтому править там вручную не нужно.
+
+## Структура
 
 ```
-msbuild Builds\VisualStudio2022\GainLab.sln /m /p:Configuration=Release /p:Platform=x64
+GainLab.jucer
+Source/
+  PluginProcessor.*        Параметры, обработка блока, состояние плагина
+  PluginEditor.*           Окно 800x600, расположение элементов, фон
+  DSP/
+    GainProcessor.*        Громкость и панорама со сглаживанием
+    LevelSource.h          Измерение пика и среднего уровня (без блокировок)
+  Parameters/
+    PluginParameters.h     Параметры gain и pan, формат текста, шаг, число знаков
+  UI/
+    Theme.h                Цвета, шрифт, скруглённые прямоугольники, форматирование чисел
+    GainLabLookAndFeel.h   Отрисовка фейдеров (дорожка, ручка с тенью, рамки)
+    LevelMeter.h           Стерео-индикатор, градиент по уровню
+  Resources/
+    UbuntuSans-Regular.ttf, UbuntuSans-LICENCE.txt
+docs/
+  screenshot.png
 ```
 
-### Copy `GainLab.vst3` from
+## Как это работает
 
-`C:\Users\xz000\Desktop\rs-koo\GainLab\Builds\VisualStudio2022\x64\Release\VST3\GainLab.vst3\Contents\x86_64-win`
- to:
-`C:\Program Files\Common Files\VST3`
+- **Громкость и панорама:** `GainProcessor` для каждого значения хранит `juce::SmoothedValue` (линейное сглаживание, 20 мс) и применяет их по сэмплам. На моно-дорожке панорама ничего не делает.
+- **Измерение:** аудиопоток записывает пик и среднее в атомарные переменные, интерфейс читает их по таймеру 30 Гц. Полоса падает со скоростью 30 dB/с, пик удерживается секунду. Число под индикатором обновляется 10 раз в секунду.
+- **Шкала индикаторов** идёт от -60 до +12 dB, линия 0 dB отмечена на самих индикаторах.
+
+## Настройка под себя
+
+| Что | Где |
+|---|---|
+| Время сглаживания | `rampSeconds` в `DSP/GainProcessor.h` |
+| Число знаков и шаг фейдеров | `displayDecimals`, `valueStep` в `Parameters/PluginParameters.h` |
+| Как часто меняются числа под индикаторами | `textUpdateTicks` в `UI/LevelMeter.h` |
+| Цвета градиента индикатора | `makeGradient()` в `UI/LevelMeter.h` |
+| Цвета интерфейса, шрифт | `UI/Theme.h` |
+| Закон панорамы | `leftFactor`, `rightFactor` в `DSP/GainProcessor.cpp` |
+
+## Лицензии
+
+Шрифт Ubuntu Sans распространяется по Ubuntu Font Licence 1.0 (текст в `Source/Resources/UbuntuSans-LICENCE.txt`). Плагин распростроняется по лицензии MIT.
