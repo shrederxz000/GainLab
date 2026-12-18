@@ -61,12 +61,16 @@ namespace Theme{
                      juce::PathStrokeType(2.0f));
     }
 
-    // "+5", "0", "-12", "-Inf"
-    inline juce::String signedText(float db, float floorDb){
+    // "+5", "0", "-12", "-Inf"; с decimals = 1: "+5.3", "0.0", "-12.5"
+    inline juce::String signedText(float db, float floorDb, int decimals = 0){
         if (db <= floorDb)
             return "-Inf";
-        const int v = juce::roundToInt(db);
-        return v > 0 ? "+" + juce::String(v) : juce::String(v);
+        const float scale = std::pow(10.0f, (float) decimals);
+        const float v = std::round(db * scale) / scale;
+        const auto number = juce::String(std::abs(v), decimals);
+        if (v > 0.0f) return "+" + number;
+        if (v < 0.0f) return "-" + number;
+        return number;
     }
 
     inline void drawCentered(juce::Graphics& g, const juce::String& s, juce::Rectangle<float> area,

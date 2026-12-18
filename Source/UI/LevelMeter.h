@@ -2,6 +2,7 @@
 #include <JuceHeader.h>
 #include "../DSP/LevelSource.h"
 #include "Theme.h"
+#include "../Parameters/PluginParameters.h"
 
 // Индикатор уровня: две полосы (L и R), снизу пиковое значение в dB
 class LevelMeter : public juce::Component, private juce::Timer {
@@ -44,12 +45,12 @@ public:
 
         // число краснеет, когда уровень достиг 0 dB и выше
         const juce::Colour textColour = clipping ? juce::Colour(0xFFFF3B3B) : Theme::text;
-        Theme::drawCentered(g, Theme::signedText(shownDb, floorDb),
+        Theme::drawCentered(g, Theme::signedText(shownDb, floorDb, PluginParameters::displayDecimals),
                             { 0.0f, Theme::digitTop, Theme::colWidth, 28.0f }, textColour);
     }
 
 private:
-    static constexpr int textUpdateTicks = 5; // число обновляется раз в 3 тика (30 Гц) = 10 раз в секунду
+    static constexpr int textUpdateTicks = 3; // число обновляется раз в 3 тика (30 Гц) = 10 раз в секунду
 
     struct Channel{
         float levelDb = floorDb;

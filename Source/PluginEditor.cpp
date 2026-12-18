@@ -45,7 +45,7 @@ GainLabAudioProcessorEditor::GainLabAudioProcessorEditor(
 
     // в поле 32 px число показываем целым; точное значение можно ввести с клавиатуры (клик по числу)
     gainSlider.textFromValueFunction = [](double v) -> juce::String {
-        return Theme::signedText((float) v, PluginParameters::minGainDb);
+        return Theme::signedText((float) v, PluginParameters::minGainDb, PluginParameters::displayDecimals);
     };
     gainSlider.updateText();
 
@@ -79,7 +79,7 @@ void GainLabAudioProcessorEditor::paint (juce::Graphics& g){
     drawColumnText(g, "dB", outputX, 570.0f);
 
     // шкала уровней между индикаторами
-    for (int db : { -24, -18, -12, -9, -6, -3, 0, 3, 12 }){
+    for (int db : { -24, -18, -12, -9, -6, -3, -1, 0, 3, 12 }){
         const float y = Theme::colTopY + LevelMeter::dbToY((float) db);
         Theme::drawCentered(g, Theme::signedText((float) db, LevelMeter::floorDb),
                             { inputX + Theme::colWidth, y - 7.0f, Theme::colWidth, 14.0f },

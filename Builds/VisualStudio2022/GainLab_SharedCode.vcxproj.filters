@@ -7357,7 +7357,7 @@
       <Filter>JUCE Modules\juce_graphics\colour</Filter>
     </ClInclude>
     <ClInclude Include="C:\JUCE\modules\juce_graphics\colour\juce_FillType.h">
-      <Filter>JUCE Modules\juce_graphics\colour</Filter>w
+      <Filter>JUCE Modules\juce_graphics\colour</Filter>
     </ClInclude>
     <ClInclude Include="C:\JUCE\modules\juce_graphics\colour\juce_PixelFormats.h">
       <Filter>JUCE Modules\juce_graphics\colour</Filter>
